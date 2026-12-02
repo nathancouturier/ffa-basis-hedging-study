@@ -1,6 +1,6 @@
 {
  "artifact": "method",
- "as_of": "2026-11-15",
+ "as_of": "2026-11-30",
  "conventions": [
   {
    "name": "5TC basket, 180,000 t (to 24 December 2025)",
@@ -60,13 +60,13 @@
   }
  ],
  "coverage": {
-  "breakwave_reports": 69,
+  "breakwave_reports": 70,
   "complete_months": "July 2023; January to October 2026",
   "complete_months_180": 11,
   "complete_months_182": 10,
-  "daily_days": 1087,
+  "daily_days": 1089,
   "daily_implied_days": 230,
-  "daily_printed_days": 857,
+  "daily_printed_days": 859,
   "exact_months_180": 42,
   "exact_months_182": 10,
   "ffa_weeks_by_year": {
@@ -75,7 +75,7 @@
    "2023": 47,
    "2024": 46,
    "2025": 40,
-   "2026": 41
+   "2026": 43
   },
   "first_ffa_week": "2021-01-08",
   "hedge_observations": [
@@ -125,13 +125,13 @@
     "voyage": "C5"
    }
   ],
-  "issues_read": 332,
-  "last_ffa_week": "2026-11-15",
+  "issues_read": 334,
+  "last_ffa_week": "2026-11-30",
   "ocr_ffa_tenors": {
    "kept": 423,
    "read": 440
   },
-  "ocr_issues": 135,
+  "ocr_issues": 136,
   "published_months": "May to June 2023; August 2023 to December 2025",
   "sec_quarter_ends_bdry": 35,
   "sec_quarter_ends_bwet": 14,
@@ -157,27 +157,28 @@
     "published": 12
    },
    "2026": {
-    "complete": 10
+    "complete": 10,
+    "estimated": 1
    }
   },
   "td3c_sources": {
-   "Baltic Exchange weekly tanker report": 192
+   "Baltic Exchange weekly tanker report": 193
   },
-  "td3c_weekly": 192,
+  "td3c_weekly": 193,
   "td3c_weekly_first": "2023-01-06",
-  "td3c_weekly_last": "2026-11-20"
+  "td3c_weekly_last": "2026-11-27"
  },
  "ederington": {
   "first": "2021-01-15",
   "hedge_ratio": 0.962212,
   "last": "2026-10-12",
   "n": 106.0,
-  "pairs_considered": 267,
+  "pairs_considered": 269,
   "pairs_dropped": {
    "basket_changed": 0,
    "no_next_month_tenor": 11,
-   "no_same_day_spot": 119,
-   "not_7_days_apart": 31
+   "no_same_day_spot": 120,
+   "not_7_days_apart": 32
   },
   "pairs_implied_spot": 21,
   "pairs_in_2026": 26,
@@ -323,11 +324,11 @@
    "title": "The daily 5TC is public in full only from January 2026"
   },
   {
-   "text": "Banchero Costa's weekly (mostly Monday) Capesize FFA assessments as Hellenic Shipping News republishes them, 8 January 2021 to 15 November 2026, with gaps where issues were not reachable. The next issue's previous-week column is a re-assessment; the study uses first prints and shows the latest as a sensitivity.",
+   "text": "Banchero Costa's weekly (mostly Monday) Capesize FFA assessments as Hellenic Shipping News republishes them, 8 January 2021 to 30 November 2026, with gaps where issues were not reachable. The next issue's previous-week column is a re-assessment; the study uses first prints and shows the latest as a sensitivity.",
    "title": "The forward curve is one broker's weekly assessment"
   },
   {
-   "text": "135 of 332 issues had at least one table set in fonts that do not extract as text. A row read by OCR is kept only if it reproduces its own printed week-on-week change (bunkers: the printed spread between grades).",
+   "text": "136 of 334 issues had at least one table set in fonts that do not extract as text. A row read by OCR is kept only if it reproduces its own printed week-on-week change (bunkers: the printed spread between grades).",
    "title": "Some tables were read by OCR"
   },
   {
@@ -4543,170 +4544,170 @@
      "block": 2,
      "block_unit": "months",
      "first": "2021-02",
-     "last": "2026-10",
+     "last": "2026-11",
      "mean_ci": {
       "block": 2,
-      "estimate": 694.58039,
-      "high": 1934.557296,
-      "low": -383.229002,
+      "estimate": 721.622099,
+      "high": 1876.347084,
+      "low": -413.969616,
       "resamples": 2000,
       "seed": 20261117
      },
-     "mean_pct": 0.028853,
-     "mean_usd_day": 694.58039,
-     "median_usd_day": 1064.0,
-     "n": 69,
-     "n_naive": 68,
+     "mean_pct": 0.029658,
+     "mean_usd_day": 721.622099,
+     "median_usd_day": 1105.0,
+     "n": 70,
+     "n_naive": 69,
      "rmse_ci": {
       "block": 2,
-      "estimate": 5701.227979,
-      "high": 6400.348236,
-      "low": 4908.793644,
+      "estimate": 5668.800816,
+      "high": 6435.386928,
+      "low": 4943.895971,
       "resamples": 2000,
       "seed": 20261117
      },
-     "rmse_ffa_paired_usd_day": 5741.074156,
-     "rmse_naive_usd_day": 6315.438871,
-     "rmse_ratio_ffa_to_naive": 0.909054,
-     "rmse_usd_day": 5701.227979,
-     "share_positive": 0.594203
+     "rmse_ffa_paired_usd_day": 5707.826516,
+     "rmse_naive_usd_day": 6338.805828,
+     "rmse_ratio_ffa_to_naive": 0.900458,
+     "rmse_usd_day": 5668.800816,
+     "share_positive": 0.6
     },
     "2": {
      "block": 3,
      "block_unit": "months",
      "first": "2021-03",
-     "last": "2026-10",
+     "last": "2026-11",
      "mean_ci": {
       "block": 3,
-      "estimate": 805.7138,
-      "high": 2832.250049,
-      "low": -1265.258013,
+      "estimate": 738.646914,
+      "high": 2817.777284,
+      "low": -1244.725551,
       "resamples": 2000,
       "seed": 20261117
      },
-     "mean_pct": 0.034449,
-     "mean_usd_day": 805.7138,
-     "median_usd_day": 244.55,
-     "n": 62,
-     "n_naive": 61,
+     "mean_pct": 0.031185,
+     "mean_usd_day": 738.646914,
+     "median_usd_day": -68.4,
+     "n": 63,
+     "n_naive": 62,
      "rmse_ci": {
       "block": 3,
-      "estimate": 8356.002322,
-      "high": 9463.677532,
-      "low": 6778.728364,
+      "estimate": 8300.607186,
+      "high": 9558.226655,
+      "low": 6875.377079,
       "resamples": 2000,
       "seed": 20261117
      },
-     "rmse_ffa_paired_usd_day": 8344.907143,
-     "rmse_naive_usd_day": 9346.94018,
-     "rmse_ratio_ffa_to_naive": 0.892796,
-     "rmse_usd_day": 8356.002322,
-     "share_positive": 0.5
+     "rmse_ffa_paired_usd_day": 8288.720444,
+     "rmse_naive_usd_day": 9306.621854,
+     "rmse_ratio_ffa_to_naive": 0.890626,
+     "rmse_usd_day": 8300.607186,
+     "share_positive": 0.492063
     },
     "3": {
      "block": 4,
      "block_unit": "months",
      "first": "2022-04",
-     "last": "2026-10",
+     "last": "2026-11",
      "mean_ci": {
       "block": 4,
-      "estimate": 768.587744,
-      "high": 3958.37763,
-      "low": -2650.251636,
+      "estimate": 651.139749,
+      "high": 3862.603248,
+      "low": -2486.787783,
       "resamples": 2000,
       "seed": 20261117
      },
-     "mean_pct": 0.034193,
-     "mean_usd_day": 768.587744,
-     "median_usd_day": 1825.0,
-     "n": 55,
-     "n_naive": 54,
+     "mean_pct": 0.028522,
+     "mean_usd_day": 651.139749,
+     "median_usd_day": 1689.0,
+     "n": 56,
+     "n_naive": 55,
      "rmse_ci": {
       "block": 4,
-      "estimate": 8860.819812,
-      "high": 11058.181626,
-      "low": 6652.529504,
+      "estimate": 8815.586539,
+      "high": 11029.717409,
+      "low": 6694.085085,
       "resamples": 2000,
       "seed": 20261117
      },
-     "rmse_ffa_paired_usd_day": 8932.872831,
-     "rmse_naive_usd_day": 8779.447864,
-     "rmse_ratio_ffa_to_naive": 1.017475,
-     "rmse_usd_day": 8860.819812,
-     "share_positive": 0.545455
+     "rmse_ffa_paired_usd_day": 8885.876834,
+     "rmse_naive_usd_day": 8740.052869,
+     "rmse_ratio_ffa_to_naive": 1.016685,
+     "rmse_usd_day": 8815.586539,
+     "share_positive": 0.535714
     }
    },
    "hedge": [
     {
-     "effectiveness_k1": 0.683939,
+     "effectiveness_k1": 0.691895,
      "horizon_months": 1,
-     "n": 212,
-     "sd_hedged_usd_day": 4612.155324,
-     "sd_unhedged_usd_day": 8203.870021,
-     "voyage": "5TC trip"
-    },
-    {
-     "effectiveness_k1": 0.756628,
-     "horizon_months": 2,
      "n": 216,
-     "sd_hedged_usd_day": 4609.449309,
-     "sd_unhedged_usd_day": 9343.587415,
+     "sd_hedged_usd_day": 4643.529011,
+     "sd_unhedged_usd_day": 8365.633252,
      "voyage": "5TC trip"
     },
     {
-     "effectiveness_k1": 0.802425,
-     "horizon_months": 3,
-     "n": 187,
-     "sd_hedged_usd_day": 4565.924116,
-     "sd_unhedged_usd_day": 10272.172557,
-     "voyage": "5TC trip"
-    },
-    {
-     "effectiveness_k1": 0.485043,
-     "horizon_months": 1,
-     "n": 190,
-     "sd_hedged_usd_day": 7050.11464,
-     "sd_unhedged_usd_day": 9824.508785,
-     "voyage": "C3"
-    },
-    {
-     "effectiveness_k1": 0.563141,
+     "effectiveness_k1": 0.75253,
      "horizon_months": 2,
-     "n": 182,
-     "sd_hedged_usd_day": 7076.724645,
-     "sd_unhedged_usd_day": 10706.850575,
-     "voyage": "C3"
+     "n": 220,
+     "sd_hedged_usd_day": 4641.263942,
+     "sd_unhedged_usd_day": 9329.864867,
+     "voyage": "5TC trip"
     },
     {
-     "effectiveness_k1": 0.588417,
+     "effectiveness_k1": 0.80248,
      "horizon_months": 3,
-     "n": 182,
-     "sd_hedged_usd_day": 7263.226715,
-     "sd_unhedged_usd_day": 11321.418437,
+     "n": 188,
+     "sd_hedged_usd_day": 4554.725897,
+     "sd_unhedged_usd_day": 10248.41849,
+     "voyage": "5TC trip"
+    },
+    {
+     "effectiveness_k1": 0.477712,
+     "horizon_months": 1,
+     "n": 192,
+     "sd_hedged_usd_day": 7157.540494,
+     "sd_unhedged_usd_day": 9903.957306,
      "voyage": "C3"
     },
     {
-     "effectiveness_k1": 0.551388,
+     "effectiveness_k1": 0.568806,
+     "horizon_months": 2,
+     "n": 186,
+     "sd_hedged_usd_day": 7178.045281,
+     "sd_unhedged_usd_day": 10931.244696,
+     "voyage": "C3"
+    },
+    {
+     "effectiveness_k1": 0.5892,
+     "horizon_months": 3,
+     "n": 184,
+     "sd_hedged_usd_day": 7376.64475,
+     "sd_unhedged_usd_day": 11509.162743,
+     "voyage": "C3"
+    },
+    {
+     "effectiveness_k1": 0.557079,
      "horizon_months": 1,
-     "n": 212,
-     "sd_hedged_usd_day": 7203.7036,
-     "sd_unhedged_usd_day": 10755.252697,
+     "n": 216,
+     "sd_hedged_usd_day": 7198.993859,
+     "sd_unhedged_usd_day": 10817.050015,
      "voyage": "C5"
     },
     {
-     "effectiveness_k1": 0.637428,
+     "effectiveness_k1": 0.634246,
      "horizon_months": 2,
-     "n": 216,
-     "sd_hedged_usd_day": 7153.990137,
-     "sd_unhedged_usd_day": 11880.953564,
+     "n": 220,
+     "sd_hedged_usd_day": 7150.112887,
+     "sd_unhedged_usd_day": 11822.737897,
      "voyage": "C5"
     },
     {
-     "effectiveness_k1": 0.678289,
+     "effectiveness_k1": 0.67805,
      "horizon_months": 3,
-     "n": 187,
-     "sd_hedged_usd_day": 7332.106039,
-     "sd_unhedged_usd_day": 12926.944185,
+     "n": 188,
+     "sd_hedged_usd_day": 7321.883127,
+     "sd_unhedged_usd_day": 12904.124997,
      "voyage": "C5"
     }
    ],
@@ -5214,7 +5215,7 @@
    "note": "a 2026 price and its settlement move by the same fixed USD 3,503, so forecast errors cannot change"
   }
  ],
- "sources_line": "Baltic Exchange Guide to Market Benchmarks v8.8 and v7.09; EEX and ICE contract specifications; every source in the manifest. Retrieved to 24 November 2026.",
+ "sources_line": "Baltic Exchange Guide to Market Benchmarks v8.8 and v7.09; EEX and ICE contract specifications; every source in the manifest. Retrieved to 2 December 2026.",
  "validation": [
   {
    "error": 0.0,

@@ -1,6 +1,6 @@
 {
  "artifact": "curve",
- "as_of": "2026-11-15",
+ "as_of": "2026-11-30",
  "cited_curves": [
   {
    "basket_how": "before 2 January 2026 only the 180,000 t basket settled",
@@ -293,88 +293,88 @@
   {
    "basket_how": "labelled on the page",
    "basket_t": 182000,
-   "date": "2026-11-15",
+   "date": "2026-11-30",
    "flags": [],
-   "issue": "2026-W46",
+   "issue": "2026-W48",
    "page": 16,
    "reprints": [],
-   "source": "Banchero Costa weekly market report 2026-W46, Dry bulk FFA assessments (Capesize)",
+   "source": "Banchero Costa weekly market report 2026-W48, Dry bulk FFA assessments (Capesize)",
    "spot_kind": "printed",
-   "spot_on": "2026-11-13",
+   "spot_on": "2026-11-27",
    "spot_sources": [
     "Banchero Costa weekly report"
    ],
-   "spot_usd_day": 42798.0,
+   "spot_usd_day": 45558.0,
    "tenors": [
-    {
-     "kind": "month",
-     "label": "Nov-26",
-     "period": "2026-11",
-     "usd_day": 40117.0
-    },
     {
      "kind": "month",
      "label": "Dec-26",
      "period": "2026-12",
-     "usd_day": 40103.0
+     "usd_day": 40596.0
     },
     {
      "kind": "month",
      "label": "Jan-27",
      "period": "2027-01",
-     "usd_day": 34132.0
+     "usd_day": 32121.0
     },
     {
      "kind": "month",
      "label": "Feb-27",
      "period": "2027-02",
-     "usd_day": 28639.0
+     "usd_day": 26999.0
     },
     {
      "kind": "month",
      "label": "Mar-27",
      "period": "2027-03",
-     "usd_day": 34010.0
+     "usd_day": 32507.0
     },
     {
      "kind": "month",
      "label": "Apr-27",
      "period": "2027-04",
-     "usd_day": 35624.0
+     "usd_day": 35017.0
     },
     {
      "kind": "quarter",
      "label": "Q2 27",
      "period": "2027-Q2",
-     "usd_day": 36182.0
+     "usd_day": 34972.0
     },
     {
      "kind": "quarter",
      "label": "Q3 27",
      "period": "2027-Q3",
-     "usd_day": 35467.0
+     "usd_day": 34553.0
     },
     {
      "kind": "quarter",
      "label": "Q4 27",
      "period": "2027-Q4",
-     "usd_day": 35474.0
+     "usd_day": 34596.0
+    },
+    {
+     "kind": "quarter",
+     "label": "Q1 28",
+     "period": "2028-Q1",
+     "usd_day": 26674.0
     }
    ],
-   "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Bancosta-Weekly-2026-46.pdf"
+   "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Bancosta-Weekly-2026-48.pdf"
   }
  ],
  "q1_discount": {
-  "mean_pct": -0.429855,
-  "n": 153,
+  "mean_pct": -0.428551,
+  "n": 154,
   "share_below": 1.0
  },
  "shares": {
   "front_spread": {
    "all": {
-    "backwardation": 0.4053030303030303,
-    "contango": 0.5946969696969697,
-    "n": 264
+    "backwardation": 0.40977443609022557,
+    "contango": 0.5902255639097744,
+    "n": 266
    }
   },
   "front_spread_by_month": {
@@ -389,9 +389,9 @@
     "n": 25
    },
    "11": {
-    "backwardation": 0.6363636363636364,
-    "contango": 0.36363636363636365,
-    "n": 22
+    "backwardation": 0.6666666666666666,
+    "contango": 0.3333333333333333,
+    "n": 24
    },
    "12": {
     "backwardation": 1.0,
@@ -466,16 +466,16 @@
     "n": 40
    },
    "2026": {
-    "backwardation": 0.46153846153846156,
-    "contango": 0.5384615384615384,
-    "n": 39
+    "backwardation": 0.4878048780487805,
+    "contango": 0.5121951219512195,
+    "n": 41
    }
   },
   "front_vs_spot": {
    "all": {
-    "backwardation": 0.4830188679245283,
-    "contango": 0.5169811320754717,
-    "n": 265
+    "backwardation": 0.4868913857677903,
+    "contango": 0.5131086142322098,
+    "n": 267
    }
   },
   "front_vs_spot_by_month": {
@@ -490,9 +490,9 @@
     "n": 24
    },
    "11": {
-    "backwardation": 0.6956521739130435,
-    "contango": 0.30434782608695654,
-    "n": 23
+    "backwardation": 0.72,
+    "contango": 0.28,
+    "n": 25
    },
    "12": {
     "backwardation": 0.7142857142857143,
@@ -567,23 +567,23 @@
     "n": 39
    },
    "2026": {
-    "backwardation": 0.43902439024390244,
-    "contango": 0.5609756097560976,
-    "n": 41
+    "backwardation": 0.46511627906976744,
+    "contango": 0.5348837209302325,
+    "n": 43
    }
   },
   "month_spreads": {
    "all": {
-    "backwardation": 0.4220055710306407,
-    "contango": 0.5779944289693594,
-    "n": 718
+    "backwardation": 0.4236588720770289,
+    "contango": 0.5763411279229711,
+    "n": 727
    }
   },
   "quarter_spreads": {
    "all": {
-    "backwardation": 0.43364197530864196,
-    "contango": 0.566358024691358,
-    "n": 648
+    "backwardation": 0.433587786259542,
+    "contango": 0.566412213740458,
+    "n": 655
    }
   }
  },
@@ -638,16 +638,16 @@
    "spot_to": 35000.0
   },
   {
-   "contango_share": 0.090909,
-   "mean_slope_pct": -0.189771,
-   "n": 11,
+   "contango_share": 0.083333,
+   "mean_slope_pct": -0.194922,
+   "n": 12,
    "spot_from": 35000.0,
    "spot_to": 40000.0
   },
   {
    "contango_share": 0.0,
-   "mean_slope_pct": -0.245208,
-   "n": 6,
+   "mean_slope_pct": -0.241704,
+   "n": 7,
    "spot_from": 40000.0,
    "spot_to": 45000.0
   },
@@ -687,7 +687,7 @@
    "spot_to": 85000.0
   }
  ],
- "sources_line": "Banchero Costa weekly FFA assessments; Baltic 5TC prints; Amplify Commodity Trust filings (SEC). Retrieved to 24 November 2026.",
+ "sources_line": "Banchero Costa weekly FFA assessments; Baltic 5TC prints; Amplify Commodity Trust filings (SEC). Retrieved to 2 December 2026.",
  "td3c_strips": [
   {
    "as_of": "2023-06-30",
@@ -2695,6 +2695,18 @@
   {
    "basket_t": 182000,
    "date": "2026-11-15",
+   "front_spread": "backwardation",
+   "front_vs_spot": "backwardation"
+  },
+  {
+   "basket_t": 182000,
+   "date": "2026-11-22",
+   "front_spread": "backwardation",
+   "front_vs_spot": "backwardation"
+  },
+  {
+   "basket_t": 182000,
+   "date": "2026-11-30",
    "front_spread": "backwardation",
    "front_vs_spot": "backwardation"
   }

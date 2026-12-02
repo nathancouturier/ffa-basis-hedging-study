@@ -1,6 +1,6 @@
 {
  "artifact": "overview",
- "as_of": "2026-11-15",
+ "as_of": "2026-11-30",
  "effectiveness": [
   {
    "curve_baskets": {
@@ -481,8 +481,8 @@
   {
    "key": "contango_share",
    "measure": "front month above the spot of the curve's day, or of the latest earlier day within four days (the Friday before a Monday curve), on the same basket",
-   "n": 265,
-   "value": 0.517
+   "n": 267,
+   "value": 0.5131
   },
   {
    "key": "td3c_peak",
@@ -544,5 +544,5 @@
   "sd_unhedged_usd_day": 9701.0,
   "voyage": "C5"
  },
- "sources_line": "Banchero Costa weekly FFA assessments and spot tables (via Hellenic Shipping News); Baltic 5TC daily prints (handybulk.com, Reuters as republished); Himalaya Shipping monthly averages (SEC); voyage-tce-model engine. Retrieved to 24 November 2026."
+ "sources_line": "Banchero Costa weekly FFA assessments and spot tables (via Hellenic Shipping News); Baltic 5TC daily prints (handybulk.com, Reuters as republished); Himalaya Shipping monthly averages (SEC); voyage-tce-model engine. Retrieved to 2 December 2026."
 }

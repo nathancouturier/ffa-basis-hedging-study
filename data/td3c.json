@@ -1,6 +1,6 @@
 {
  "artifact": "td3c",
- "as_of": "2026-11-20",
+ "as_of": "2026-12-01",
  "breakwave": [
   {
    "btfi_points": 1179.0,
@@ -415,6 +415,12 @@
    "date": "2026-11-17",
    "td3c_usd_t": 200.96,
    "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/BreakwaveTankersNovember172026Report.pdf"
+  },
+  {
+   "btfi_points": 14547.0,
+   "date": "2026-12-01",
+   "td3c_usd_t": 204.88,
+   "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/BreakwaveTankersDecember12026Report.pdf"
   }
  ],
  "breakwave_statement": {
@@ -1205,7 +1211,7 @@
    "settlement_estimate_usd_t": 252.625
   },
   "2026-11": {
-   "ended": false,
+   "ended": true,
    "fixture_on": "2026-11-03",
    "fixture_url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/BreakwaveTankersNovember32026Report.pdf",
    "fixture_usd_t": 256.16,
@@ -1214,6 +1220,17 @@
     "2026-11-17"
    ],
    "prints": 2,
+   "settlement_estimate_usd_t": 228.56
+  },
+  "2026-12": {
+   "ended": false,
+   "fixture_on": "2026-12-01",
+   "fixture_url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/BreakwaveTankersDecember12026Report.pdf",
+   "fixture_usd_t": 204.88,
+   "print_dates": [
+    "2026-12-01"
+   ],
+   "prints": 1,
    "settlement_estimate_usd_t": null
   }
  },
@@ -1262,9 +1279,9 @@
   },
   "2026": {
    "consistent": false,
-   "dispersion": 0.048,
+   "dispersion": 0.0408,
    "min_pairs": 4,
-   "n": 15,
+   "n": 16,
    "tolerance": 0.02
   }
  },
@@ -1547,12 +1564,12 @@
   },
   "2026-11": {
    "flagged_weeks": 0,
-   "month_to_date": true,
-   "weeks": 3,
-   "ws_points": 1083.55
+   "month_to_date": false,
+   "weeks": 4,
+   "ws_points": 1071.1
   }
  },
- "sources_line": "Baltic Exchange weekly tanker reports; Breakwave Advisors tanker reports (via Hellenic Shipping News); Amplify Commodity Trust filings (SEC); EIA. Retrieved to 24 November 2026.",
+ "sources_line": "Baltic Exchange weekly tanker reports; Breakwave Advisors tanker reports (via Hellenic Shipping News); Amplify Commodity Trust filings (SEC); EIA. Retrieved to 2 December 2026.",
  "statement_check": {
   "date": "2026-04-07",
   "discount": 0.5,
@@ -1601,12 +1618,12 @@
     "effectiveness_k1": null,
     "first": "2023-08",
     "horizon_months": 2,
-    "last": "2026-08",
-    "mean_error_usd_t": 8.443692307692308,
-    "n": 13,
-    "n_effectiveness": 7,
-    "rmse_usd_t": 17.11605009250764,
-    "share_positive": 0.8461538461538461
+    "last": "2026-11",
+    "mean_error_usd_t": 9.429214285714286,
+    "n": 14,
+    "n_effectiveness": 8,
+    "rmse_usd_t": 17.53187159147591,
+    "share_positive": 0.8571428571428571
    },
    {
     "effectiveness_k1": null,
@@ -1628,8 +1645,8 @@
    },
    {
     "horizon_months": 2,
-    "n": 13,
-    "n_two_prints": 7
+    "n": 14,
+    "n_two_prints": 8
    },
    {
     "horizon_months": 3,
@@ -2106,6 +2123,18 @@
     "prints": 2,
     "settlement": 252.625,
     "unhedged": 5.932999999999993
+   },
+   {
+    "as_of": "2026-09-30",
+    "contract": "2026-11",
+    "error": 22.241000000000014,
+    "f0": 206.319,
+    "horizon_months": 2,
+    "paper_move": 22.241000000000014,
+    "physical": 256.16,
+    "prints": 2,
+    "settlement": 228.56,
+    "unhedged": 49.84100000000004
    }
   ],
   "threshold_months": 12,
@@ -2125,12 +2154,12 @@
     "effectiveness_k1": null,
     "first": "2023-08",
     "horizon_months": 2,
-    "last": "2026-08",
-    "mean_error_usd_t": 8.443692307692308,
-    "n": 13,
-    "n_effectiveness": 7,
-    "rmse_usd_t": 17.11605009250764,
-    "share_positive": 0.8461538461538461
+    "last": "2026-11",
+    "mean_error_usd_t": 9.429214285714286,
+    "n": 14,
+    "n_effectiveness": 8,
+    "rmse_usd_t": 17.53187159147591,
+    "share_positive": 0.8571428571428571
    },
    {
     "effectiveness_k1": null,
@@ -5237,6 +5266,20 @@
    "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-47.html",
    "week": "2026-11-20",
    "ws_points": 1015.63
+  },
+  {
+   "assessed_day": null,
+   "note": null,
+   "source": "Baltic Exchange weekly tanker report",
+   "tce_usd_day": 1100100.0,
+   "td34_assessed_day": null,
+   "td34_tce_usd_day": 336098.0,
+   "td34_ws_points": 336.94,
+   "thin_market": false,
+   "thin_reason": null,
+   "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html",
+   "week": "2026-11-27",
+   "ws_points": 1033.75
   }
  ]
 }

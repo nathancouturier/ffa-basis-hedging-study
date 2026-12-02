@@ -1,6 +1,6 @@
 {
  "artifact": "roll",
- "as_of": "2026-11-15",
+ "as_of": "2026-11-30",
  "bias": [
   {
    "block": 2,
@@ -1988,7 +1988,15 @@
    "status": "complete",
    "usd_day_180": 33254.0,
    "usd_day_182": 36757.0
+  },
+  {
+   "coverage": 0.190476,
+   "month": "2026-11",
+   "published_url": null,
+   "status": "estimated",
+   "usd_day_180": 38642.0,
+   "usd_day_182": 42144.0
   }
  ],
- "sources_line": "Banchero Costa weekly FFA assessments; 5TC monthly settlements from daily prints and Himalaya Shipping's published averages (SEC). Retrieved to 24 November 2026."
+ "sources_line": "Banchero Costa weekly FFA assessments; 5TC monthly settlements from daily prints and Himalaya Shipping's published averages (SEC). Retrieved to 2 December 2026."
 }
