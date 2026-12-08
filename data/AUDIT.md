@@ -81,13 +81,13 @@ no level columns in the downloads except the SEC marks.
 | FFA curves by year | 2021: 49, 2022: 45, 2023: 47, 2024: 46, 2025: 40, 2026: 43 |
 | Banchero Costa issues read | 334 (136 with at least one table read by OCR) |
 | FFA tenors read by OCR that reproduce their printed week-on-week change (the rest are left out) | 423 of 440 |
-| Monthly settlements by year | 2020: 7 estimated; 2021: 12 estimated; 2022: 12 estimated; 2023: 1 complete, 4 estimated, 7 published; 2024: 12 published; 2025: 12 published; 2026: 10 complete, 1 estimated |
-| Complete settlement months (the study's own average of every publication day) | 11 on the 180,000 t basket (July 2023; January to October 2026); 10 of them also on the 182,000 t basket |
+| Monthly settlements by year | 2020: 7 estimated; 2021: 12 estimated; 2022: 12 estimated; 2023: 1 complete, 4 estimated, 7 published; 2024: 12 published; 2025: 12 published; 2026: 11 complete |
+| Complete settlement months (the study's own average of every publication day) | 12 on the 180,000 t basket (July 2023; January to November 2026); 11 of them also on the 182,000 t basket |
 | Published settlement months (Himalaya Shipping, SEC) | May to June 2023; August 2023 to December 2025 |
-| Exact settlement months (complete or published), 180,000 t | 42 |
-| Days in the pooled daily 5TC | 1089 |
-| Hedge observations (voyage, horizon, fixtures) | 5TC trip 1m 154, 5TC trip 2m 157, 5TC trip 3m 128, C3 1m 132, C3 2m 123, C3 3m 123, C5 1m 154, C5 2m 157, C5 3m 128 |
-| TD3C weekly prints | 193 (2023-01-06 to 2026-11-27) |
+| Exact settlement months (complete or published), 180,000 t | 43 |
+| Days in the pooled daily 5TC | 1106 |
+| Hedge observations (voyage, horizon, fixtures) | 5TC trip 1m 158, 5TC trip 2m 161, 5TC trip 3m 129, C3 1m 134, C3 2m 127, C3 3m 125, C5 1m 158, C5 2m 161, C5 3m 129 |
+| TD3C weekly prints | 194 (2023-01-06 to 2026-12-04) |
 | Breakwave tanker reports | 70 |
 | SEC quarter ends | BDRY 35, BWET 14 |
 

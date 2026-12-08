@@ -5,111 +5,111 @@
   {
    "curve_baskets": {
     "180000": 124,
-    "182000": 30
+    "182000": 34
    },
    "cvar_charterer_hedged_usd_day": 10521.0,
    "cvar_charterer_unhedged_usd_day": 19989.0,
-   "cvar_hedged_usd_day": 7531.0,
-   "cvar_reduction_k1": 0.381879,
+   "cvar_hedged_usd_day": 7933.0,
+   "cvar_reduction_k1": 0.443457,
    "cvar_reduction_k1_charterer": 0.473676,
    "cvar_route_mean_removed_usd_day": 0.0,
-   "cvar_unhedged_usd_day": 12183.0,
-   "effectiveness_k1": 0.649614,
+   "cvar_unhedged_usd_day": 14255.0,
+   "effectiveness_k1": 0.67196,
    "effectiveness_k1_ci": {
     "block": 8,
-    "high": 0.739702,
-    "low": 0.557605,
+    "high": 0.73335,
+    "low": 0.548102,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.476245,
-   "effectiveness_kstar_oos": 0.488623,
+   "effectiveness_k1_same_rows": 0.554356,
+   "effectiveness_kstar_oos": 0.559109,
    "first_fixture": "2023-05-05",
    "horizon_months": 1,
-   "k_in_sample": 0.9,
-   "k_oos_last": 0.945,
+   "k_in_sample": 0.928,
+   "k_oos_last": 0.936,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-10-02",
-   "mean_hedged_usd_day": -43.0,
-   "mean_unhedged_usd_day": 1560.0,
-   "n": 154,
-   "n_oos": 93,
+   "last_fixture": "2026-10-30",
+   "mean_hedged_usd_day": -150.0,
+   "mean_unhedged_usd_day": 1164.0,
+   "n": 158,
+   "n_oos": 97,
    "oos_first_fixture": "2024-08-02",
    "residual_mean_usd_day": {
     "route": 0.0,
-    "size": 68.0,
-    "timing": -111.0
+    "size": 67.0,
+    "timing": -216.0
    },
    "residual_sd_usd_day": {
     "route": 0.0,
-    "size": 486.0,
-    "timing": 4553.0
+    "size": 480.0,
+    "timing": 4586.0
    },
    "residual_variance_share": {
     "route": 0.0,
-    "size": 0.006775,
-    "timing": 0.993225
+    "size": 0.006843,
+    "timing": 0.993157
    },
-   "sd_hedged_usd_day": 4558.0,
-   "sd_unhedged_usd_day": 7700.0,
+   "sd_hedged_usd_day": 4592.0,
+   "sd_unhedged_usd_day": 8018.0,
    "voyage": "5TC trip"
   },
   {
    "curve_baskets": {
     "180000": 130,
-    "182000": 27
+    "182000": 31
    },
-   "cvar_charterer_hedged_usd_day": 10521.0,
-   "cvar_charterer_unhedged_usd_day": 22439.0,
-   "cvar_hedged_usd_day": 7449.0,
-   "cvar_reduction_k1": 0.351706,
-   "cvar_reduction_k1_charterer": 0.531147,
+   "cvar_charterer_hedged_usd_day": 10258.0,
+   "cvar_charterer_unhedged_usd_day": 22094.0,
+   "cvar_hedged_usd_day": 7666.0,
+   "cvar_reduction_k1": 0.334915,
+   "cvar_reduction_k1_charterer": 0.535701,
    "cvar_route_mean_removed_usd_day": 0.0,
-   "cvar_unhedged_usd_day": 11490.0,
-   "effectiveness_k1": 0.717081,
+   "cvar_unhedged_usd_day": 11527.0,
+   "effectiveness_k1": 0.716393,
    "effectiveness_k1_ci": {
     "block": 13,
-    "high": 0.782575,
-    "low": 0.630805,
+    "high": 0.777994,
+    "low": 0.619219,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.58921,
-   "effectiveness_kstar_oos": 0.586265,
+   "effectiveness_k1_same_rows": 0.59813,
+   "effectiveness_kstar_oos": 0.593851,
    "first_fixture": "2023-05-05",
    "horizon_months": 2,
-   "k_in_sample": 0.965,
-   "k_oos_last": 0.975,
+   "k_in_sample": 0.976,
+   "k_oos_last": 0.977,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-10-02",
-   "mean_hedged_usd_day": 43.0,
-   "mean_unhedged_usd_day": 2402.0,
-   "n": 157,
-   "n_oos": 90,
+   "last_fixture": "2026-10-30",
+   "mean_hedged_usd_day": -64.0,
+   "mean_unhedged_usd_day": 2147.0,
+   "n": 161,
+   "n_oos": 94,
    "oos_first_fixture": "2024-09-06",
    "residual_mean_usd_day": {
     "route": 0.0,
-    "size": 178.0,
-    "timing": -135.0
+    "size": 174.0,
+    "timing": -238.0
    },
    "residual_sd_usd_day": {
     "route": 0.0,
-    "size": 773.0,
-    "timing": 4506.0
+    "size": 764.0,
+    "timing": 4539.0
    },
    "residual_variance_share": {
     "route": 0.0,
-    "size": 0.031687,
-    "timing": 0.968313
+    "size": 0.031308,
+    "timing": 0.968692
    },
-   "sd_hedged_usd_day": 4587.0,
-   "sd_unhedged_usd_day": 8624.0,
+   "sd_hedged_usd_day": 4622.0,
+   "sd_unhedged_usd_day": 8679.0,
    "voyage": "5TC trip"
   },
   {
    "curve_baskets": {
     "180000": 117,
-    "182000": 11
+    "182000": 12
    },
    "cvar_charterer_hedged_usd_day": 10556.0,
    "cvar_charterer_unhedged_usd_day": 23495.0,
@@ -118,365 +118,365 @@
    "cvar_reduction_k1_charterer": 0.55071,
    "cvar_route_mean_removed_usd_day": 0.0,
    "cvar_unhedged_usd_day": 11607.0,
-   "effectiveness_k1": 0.762594,
+   "effectiveness_k1": 0.762464,
    "effectiveness_k1_ci": {
     "block": 17,
-    "high": 0.813095,
-    "low": 0.640234,
+    "high": 0.811332,
+    "low": 0.640829,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.689084,
-   "effectiveness_kstar_oos": 0.684098,
+   "effectiveness_k1_same_rows": 0.689138,
+   "effectiveness_kstar_oos": 0.684181,
    "first_fixture": "2023-05-05",
    "horizon_months": 3,
    "k_in_sample": 0.991,
    "k_oos_last": 0.965,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-10-02",
-   "mean_hedged_usd_day": 332.0,
-   "mean_unhedged_usd_day": 2371.0,
-   "n": 128,
-   "n_oos": 58,
+   "last_fixture": "2026-10-09",
+   "mean_hedged_usd_day": 342.0,
+   "mean_unhedged_usd_day": 2379.0,
+   "n": 129,
+   "n_oos": 59,
    "oos_first_fixture": "2024-10-04",
    "residual_mean_usd_day": {
     "route": 0.0,
-    "size": 164.0,
-    "timing": 168.0
+    "size": 163.0,
+    "timing": 179.0
    },
    "residual_sd_usd_day": {
     "route": 0.0,
-    "size": 743.0,
-    "timing": 4533.0
+    "size": 741.0,
+    "timing": 4517.0
    },
    "residual_variance_share": {
     "route": 0.0,
-    "size": 0.004695,
-    "timing": 0.995305
+    "size": 0.004611,
+    "timing": 0.995389
    },
-   "sd_hedged_usd_day": 4493.0,
-   "sd_unhedged_usd_day": 9221.0,
+   "sd_hedged_usd_day": 4477.0,
+   "sd_unhedged_usd_day": 9186.0,
    "voyage": "5TC trip"
   },
   {
    "curve_baskets": {
     "180000": 117,
-    "182000": 15
+    "182000": 17
    },
-   "cvar_charterer_hedged_usd_day": 12523.0,
-   "cvar_charterer_unhedged_usd_day": 18328.0,
-   "cvar_hedged_usd_day": 16620.0,
-   "cvar_reduction_k1": -0.368277,
-   "cvar_reduction_k1_charterer": 0.316722,
-   "cvar_route_mean_removed_usd_day": -2053.0,
-   "cvar_unhedged_usd_day": 12147.0,
-   "effectiveness_k1": 0.159271,
+   "cvar_charterer_hedged_usd_day": 12994.0,
+   "cvar_charterer_unhedged_usd_day": 18583.0,
+   "cvar_hedged_usd_day": 16601.0,
+   "cvar_reduction_k1": -0.368841,
+   "cvar_reduction_k1_charterer": 0.300763,
+   "cvar_route_mean_removed_usd_day": -2072.0,
+   "cvar_unhedged_usd_day": 12128.0,
+   "effectiveness_k1": 0.149463,
    "effectiveness_k1_ci": {
     "block": 8,
-    "high": 0.388244,
-    "low": -0.204123,
+    "high": 0.385436,
+    "low": -0.192015,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.237372,
-   "effectiveness_kstar_oos": 0.321719,
+   "effectiveness_k1_same_rows": 0.208511,
+   "effectiveness_kstar_oos": 0.294458,
    "first_fixture": "2023-05-05",
    "horizon_months": 1,
-   "k_in_sample": 0.595,
-   "k_oos_last": 0.555,
+   "k_in_sample": 0.592,
+   "k_oos_last": 0.587,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-08-14",
-   "mean_hedged_usd_day": -2578.0,
-   "mean_unhedged_usd_day": -644.0,
-   "n": 132,
-   "n_oos": 62,
+   "last_fixture": "2026-09-11",
+   "mean_hedged_usd_day": -2384.0,
+   "mean_unhedged_usd_day": -459.0,
+   "n": 134,
+   "n_oos": 64,
    "oos_first_fixture": "2024-10-04",
    "residual_mean_usd_day": {
-    "route": -2053.0,
-    "size": 80.0,
-    "timing": -604.0
+    "route": -2072.0,
+    "size": 78.0,
+    "timing": -390.0
    },
    "residual_sd_usd_day": {
-    "route": 3697.0,
-    "size": 524.0,
-    "timing": 6001.0
+    "route": 3674.0,
+    "size": 520.0,
+    "timing": 6207.0
    },
    "residual_variance_share": {
-    "route": 0.273287,
-    "size": 0.009662,
-    "timing": 0.717051
+    "route": 0.255166,
+    "size": 0.008887,
+    "timing": 0.735946
    },
-   "sd_hedged_usd_day": 7017.0,
-   "sd_unhedged_usd_day": 7653.0,
+   "sd_hedged_usd_day": 7141.0,
+   "sd_unhedged_usd_day": 7743.0,
    "voyage": "C3"
   },
   {
    "curve_baskets": {
     "180000": 116,
-    "182000": 7
+    "182000": 11
    },
-   "cvar_charterer_hedged_usd_day": 12653.0,
-   "cvar_charterer_unhedged_usd_day": 22129.0,
-   "cvar_hedged_usd_day": 15376.0,
-   "cvar_reduction_k1": -0.370449,
-   "cvar_reduction_k1_charterer": 0.428204,
-   "cvar_route_mean_removed_usd_day": -2184.0,
-   "cvar_unhedged_usd_day": 11220.0,
-   "effectiveness_k1": 0.365464,
+   "cvar_charterer_hedged_usd_day": 13069.0,
+   "cvar_charterer_unhedged_usd_day": 22293.0,
+   "cvar_hedged_usd_day": 15412.0,
+   "cvar_reduction_k1": -0.369263,
+   "cvar_reduction_k1_charterer": 0.413741,
+   "cvar_route_mean_removed_usd_day": -2148.0,
+   "cvar_unhedged_usd_day": 11256.0,
+   "effectiveness_k1": 0.382079,
    "effectiveness_k1_ci": {
     "block": 13,
-    "high": 0.536237,
-    "low": -0.077671,
+    "high": 0.561403,
+    "low": -0.026206,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.588651,
-   "effectiveness_kstar_oos": 0.506959,
+   "effectiveness_k1_same_rows": 0.591936,
+   "effectiveness_kstar_oos": 0.503766,
    "first_fixture": "2023-05-05",
    "horizon_months": 2,
-   "k_in_sample": 0.739,
+   "k_in_sample": 0.767,
    "k_oos_last": 0.686,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-08-14",
-   "mean_hedged_usd_day": -2176.0,
-   "mean_unhedged_usd_day": -368.0,
-   "n": 123,
-   "n_oos": 51,
+   "last_fixture": "2026-09-11",
+   "mean_hedged_usd_day": -1914.0,
+   "mean_unhedged_usd_day": 82.0,
+   "n": 127,
+   "n_oos": 55,
    "oos_first_fixture": "2024-10-11",
    "residual_mean_usd_day": {
-    "route": -2184.0,
-    "size": 114.0,
-    "timing": -106.0
+    "route": -2148.0,
+    "size": 110.0,
+    "timing": 124.0
    },
    "residual_sd_usd_day": {
-    "route": 3571.0,
-    "size": 624.0,
-    "timing": 6025.0
+    "route": 3546.0,
+    "size": 614.0,
+    "timing": 6195.0
    },
    "residual_variance_share": {
-    "route": 0.265404,
-    "size": 0.00947,
-    "timing": 0.725127
+    "route": 0.250092,
+    "size": 0.008342,
+    "timing": 0.741566
    },
-   "sd_hedged_usd_day": 7030.0,
-   "sd_unhedged_usd_day": 8825.0,
+   "sd_hedged_usd_day": 7129.0,
+   "sd_unhedged_usd_day": 9069.0,
    "voyage": "C3"
   },
   {
    "curve_baskets": {
     "180000": 117,
-    "182000": 6
+    "182000": 8
    },
-   "cvar_charterer_hedged_usd_day": 12775.0,
-   "cvar_charterer_unhedged_usd_day": 21914.0,
-   "cvar_hedged_usd_day": 15867.0,
-   "cvar_reduction_k1": -0.473469,
-   "cvar_reduction_k1_charterer": 0.41701,
-   "cvar_route_mean_removed_usd_day": -2306.0,
-   "cvar_unhedged_usd_day": 10768.0,
-   "effectiveness_k1": 0.325714,
+   "cvar_charterer_hedged_usd_day": 13244.0,
+   "cvar_charterer_unhedged_usd_day": 22915.0,
+   "cvar_hedged_usd_day": 15851.0,
+   "cvar_reduction_k1": -0.474168,
+   "cvar_reduction_k1_charterer": 0.422053,
+   "cvar_route_mean_removed_usd_day": -2322.0,
+   "cvar_unhedged_usd_day": 10752.0,
+   "effectiveness_k1": 0.337151,
    "effectiveness_k1_ci": {
     "block": 17,
-    "high": 0.462997,
-    "low": 0.013351,
+    "high": 0.46899,
+    "low": 0.021072,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.396661,
-   "effectiveness_kstar_oos": 0.373685,
+   "effectiveness_k1_same_rows": 0.397629,
+   "effectiveness_kstar_oos": 0.361789,
    "first_fixture": "2023-05-05",
    "horizon_months": 3,
-   "k_in_sample": 0.701,
-   "k_oos_last": 0.705,
+   "k_in_sample": 0.721,
+   "k_oos_last": 0.692,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-07-10",
-   "mean_hedged_usd_day": -2851.0,
-   "mean_unhedged_usd_day": -424.0,
-   "n": 123,
-   "n_oos": 44,
+   "last_fixture": "2026-09-11",
+   "mean_hedged_usd_day": -2639.0,
+   "mean_unhedged_usd_day": -124.0,
+   "n": 125,
+   "n_oos": 46,
    "oos_first_fixture": "2024-12-06",
    "residual_mean_usd_day": {
-    "route": -2306.0,
-    "size": 171.0,
-    "timing": -716.0
+    "route": -2322.0,
+    "size": 168.0,
+    "timing": -485.0
    },
    "residual_sd_usd_day": {
-    "route": 3733.0,
-    "size": 758.0,
-    "timing": 6286.0
+    "route": 3707.0,
+    "size": 752.0,
+    "timing": 6497.0
    },
    "residual_variance_share": {
-    "route": 0.279146,
-    "size": -0.014115,
-    "timing": 0.734969
+    "route": 0.261391,
+    "size": -0.014053,
+    "timing": 0.752662
    },
-   "sd_hedged_usd_day": 7336.0,
-   "sd_unhedged_usd_day": 8934.0,
+   "sd_hedged_usd_day": 7467.0,
+   "sd_unhedged_usd_day": 9171.0,
    "voyage": "C3"
   },
   {
    "curve_baskets": {
     "180000": 124,
-    "182000": 30
+    "182000": 34
    },
-   "cvar_charterer_hedged_usd_day": 16598.0,
-   "cvar_charterer_unhedged_usd_day": 25601.0,
-   "cvar_hedged_usd_day": 13835.0,
-   "cvar_reduction_k1": -0.005389,
-   "cvar_reduction_k1_charterer": 0.351654,
-   "cvar_route_mean_removed_usd_day": 7499.0,
-   "cvar_unhedged_usd_day": 13761.0,
-   "effectiveness_k1": 0.441378,
+   "cvar_charterer_hedged_usd_day": 16571.0,
+   "cvar_charterer_unhedged_usd_day": 25574.0,
+   "cvar_hedged_usd_day": 14191.0,
+   "cvar_reduction_k1": 0.079964,
+   "cvar_reduction_k1_charterer": 0.352024,
+   "cvar_route_mean_removed_usd_day": 7526.0,
+   "cvar_unhedged_usd_day": 15425.0,
+   "effectiveness_k1": 0.464829,
    "effectiveness_k1_ci": {
     "block": 8,
-    "high": 0.5259,
-    "low": 0.336024,
+    "high": 0.522182,
+    "low": 0.346767,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.398139,
-   "effectiveness_kstar_oos": 0.395606,
+   "effectiveness_k1_same_rows": 0.443552,
+   "effectiveness_kstar_oos": 0.437569,
    "first_fixture": "2023-05-05",
    "horizon_months": 1,
-   "k_in_sample": 0.931,
-   "k_oos_last": 0.929,
+   "k_in_sample": 0.952,
+   "k_oos_last": 0.91,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-10-02",
-   "mean_hedged_usd_day": 7456.0,
-   "mean_unhedged_usd_day": 9059.0,
-   "n": 154,
-   "n_oos": 93,
+   "last_fixture": "2026-10-30",
+   "mean_hedged_usd_day": 7376.0,
+   "mean_unhedged_usd_day": 8690.0,
+   "n": 158,
+   "n_oos": 97,
    "oos_first_fixture": "2024-08-02",
    "residual_mean_usd_day": {
-    "route": 7499.0,
-    "size": 68.0,
-    "timing": -111.0
+    "route": 7526.0,
+    "size": 67.0,
+    "timing": -216.0
    },
    "residual_sd_usd_day": {
-    "route": 5076.0,
-    "size": 486.0,
-    "timing": 4553.0
+    "route": 5040.0,
+    "size": 480.0,
+    "timing": 4586.0
    },
    "residual_variance_share": {
-    "route": 0.547462,
-    "size": -0.000293,
-    "timing": 0.452832
+    "route": 0.541002,
+    "size": -0.000184,
+    "timing": 0.459181
    },
-   "sd_hedged_usd_day": 7251.0,
-   "sd_unhedged_usd_day": 9701.0,
+   "sd_hedged_usd_day": 7250.0,
+   "sd_unhedged_usd_day": 9910.0,
    "voyage": "C5"
   },
   {
    "curve_baskets": {
     "180000": 130,
-    "182000": 27
+    "182000": 31
    },
-   "cvar_charterer_hedged_usd_day": 16628.0,
-   "cvar_charterer_unhedged_usd_day": 28220.0,
-   "cvar_hedged_usd_day": 13163.0,
-   "cvar_reduction_k1": 0.06938,
-   "cvar_reduction_k1_charterer": 0.410786,
-   "cvar_route_mean_removed_usd_day": 7469.0,
-   "cvar_unhedged_usd_day": 14144.0,
-   "effectiveness_k1": 0.544533,
+   "cvar_charterer_hedged_usd_day": 16053.0,
+   "cvar_charterer_unhedged_usd_day": 27380.0,
+   "cvar_hedged_usd_day": 13262.0,
+   "cvar_reduction_k1": 0.079196,
+   "cvar_reduction_k1_charterer": 0.413708,
+   "cvar_route_mean_removed_usd_day": 7496.0,
+   "cvar_unhedged_usd_day": 14402.0,
+   "effectiveness_k1": 0.544429,
    "effectiveness_k1_ci": {
     "block": 13,
-    "high": 0.616069,
-    "low": 0.425876,
+    "high": 0.61477,
+    "low": 0.426039,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.509397,
-   "effectiveness_kstar_oos": 0.498909,
+   "effectiveness_k1_same_rows": 0.511801,
+   "effectiveness_kstar_oos": 0.501349,
    "first_fixture": "2023-05-05",
    "horizon_months": 2,
-   "k_in_sample": 1.027,
-   "k_oos_last": 0.995,
+   "k_in_sample": 1.033,
+   "k_oos_last": 0.988,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-10-02",
-   "mean_hedged_usd_day": 7513.0,
-   "mean_unhedged_usd_day": 9871.0,
-   "n": 157,
-   "n_oos": 90,
+   "last_fixture": "2026-10-30",
+   "mean_hedged_usd_day": 7433.0,
+   "mean_unhedged_usd_day": 9644.0,
+   "n": 161,
+   "n_oos": 94,
    "oos_first_fixture": "2024-09-06",
    "residual_mean_usd_day": {
-    "route": 7469.0,
-    "size": 178.0,
-    "timing": -135.0
+    "route": 7496.0,
+    "size": 174.0,
+    "timing": -238.0
    },
    "residual_sd_usd_day": {
-    "route": 4958.0,
-    "size": 773.0,
-    "timing": 4506.0
+    "route": 4925.0,
+    "size": 764.0,
+    "timing": 4539.0
    },
    "residual_variance_share": {
-    "route": 0.535081,
-    "size": 0.009566,
-    "timing": 0.455353
+    "route": 0.528645,
+    "size": 0.009594,
+    "timing": 0.461761
    },
-   "sd_hedged_usd_day": 7108.0,
-   "sd_unhedged_usd_day": 10533.0,
+   "sd_hedged_usd_day": 7112.0,
+   "sd_unhedged_usd_day": 10537.0,
    "voyage": "C5"
   },
   {
    "curve_baskets": {
     "180000": 117,
-    "182000": 11
+    "182000": 12
    },
-   "cvar_charterer_hedged_usd_day": 16897.0,
-   "cvar_charterer_unhedged_usd_day": 30213.0,
-   "cvar_hedged_usd_day": 13661.0,
-   "cvar_reduction_k1": 0.11969,
-   "cvar_reduction_k1_charterer": 0.440749,
-   "cvar_route_mean_removed_usd_day": 6949.0,
-   "cvar_unhedged_usd_day": 15519.0,
-   "effectiveness_k1": 0.575859,
+   "cvar_charterer_hedged_usd_day": 16877.0,
+   "cvar_charterer_unhedged_usd_day": 30193.0,
+   "cvar_hedged_usd_day": 13681.0,
+   "cvar_reduction_k1": 0.119536,
+   "cvar_reduction_k1_charterer": 0.441041,
+   "cvar_route_mean_removed_usd_day": 6969.0,
+   "cvar_unhedged_usd_day": 15539.0,
+   "effectiveness_k1": 0.575279,
    "effectiveness_k1_ci": {
     "block": 17,
-    "high": 0.64417,
-    "low": 0.441161,
+    "high": 0.639975,
+    "low": 0.436901,
     "resamples": 2000,
     "seed": 20261117
    },
-   "effectiveness_k1_same_rows": 0.549587,
-   "effectiveness_kstar_oos": 0.550593,
+   "effectiveness_k1_same_rows": 0.549199,
+   "effectiveness_kstar_oos": 0.550268,
    "first_fixture": "2023-05-05",
    "horizon_months": 3,
    "k_in_sample": 1.064,
    "k_oos_last": 1.012,
    "k_window_min_fixtures": 52,
-   "last_fixture": "2026-10-02",
-   "mean_hedged_usd_day": 7281.0,
-   "mean_unhedged_usd_day": 9320.0,
-   "n": 128,
-   "n_oos": 58,
+   "last_fixture": "2026-10-09",
+   "mean_hedged_usd_day": 7311.0,
+   "mean_unhedged_usd_day": 9348.0,
+   "n": 129,
+   "n_oos": 59,
    "oos_first_fixture": "2024-10-04",
    "residual_mean_usd_day": {
-    "route": 6949.0,
-    "size": 164.0,
-    "timing": 168.0
+    "route": 6969.0,
+    "size": 163.0,
+    "timing": 179.0
    },
    "residual_sd_usd_day": {
-    "route": 5250.0,
-    "size": 743.0,
-    "timing": 4533.0
+    "route": 5235.0,
+    "size": 741.0,
+    "timing": 4517.0
    },
    "residual_variance_share": {
-    "route": 0.56732,
-    "size": -0.00771,
-    "timing": 0.44039
+    "route": 0.567534,
+    "size": -0.007784,
+    "timing": 0.440249
    },
-   "sd_hedged_usd_day": 7402.0,
-   "sd_unhedged_usd_day": 11365.0,
+   "sd_hedged_usd_day": 7381.0,
+   "sd_unhedged_usd_day": 11325.0,
    "voyage": "C5"
   }
  ],
  "facts": [
   {
    "key": "basis_left",
-   "n": 154,
-   "unhedged_usd_day": 9701,
-   "value_usd_day": 7251
+   "n": 158,
+   "unhedged_usd_day": 9910,
+   "value_usd_day": 7250
   },
   {
    "key": "contango_share",
@@ -495,54 +495,54 @@
  "headline": {
   "curve_baskets": {
    "180000": 124,
-   "182000": 30
+   "182000": 34
   },
-  "cvar_charterer_hedged_usd_day": 16598.0,
-  "cvar_charterer_unhedged_usd_day": 25601.0,
-  "cvar_hedged_usd_day": 13835.0,
-  "cvar_reduction_k1": -0.005389,
-  "cvar_reduction_k1_charterer": 0.351654,
-  "cvar_route_mean_removed_usd_day": 7499.0,
-  "cvar_unhedged_usd_day": 13761.0,
-  "effectiveness_k1": 0.441378,
+  "cvar_charterer_hedged_usd_day": 16571.0,
+  "cvar_charterer_unhedged_usd_day": 25574.0,
+  "cvar_hedged_usd_day": 14191.0,
+  "cvar_reduction_k1": 0.079964,
+  "cvar_reduction_k1_charterer": 0.352024,
+  "cvar_route_mean_removed_usd_day": 7526.0,
+  "cvar_unhedged_usd_day": 15425.0,
+  "effectiveness_k1": 0.464829,
   "effectiveness_k1_ci": {
    "block": 8,
-   "high": 0.5259,
-   "low": 0.336024,
+   "high": 0.522182,
+   "low": 0.346767,
    "resamples": 2000,
    "seed": 20261117
   },
-  "effectiveness_k1_same_rows": 0.398139,
-  "effectiveness_kstar_oos": 0.395606,
+  "effectiveness_k1_same_rows": 0.443552,
+  "effectiveness_kstar_oos": 0.437569,
   "first_fixture": "2023-05-05",
   "horizon_months": 1,
-  "k_in_sample": 0.931,
-  "k_oos_last": 0.929,
+  "k_in_sample": 0.952,
+  "k_oos_last": 0.91,
   "k_window_min_fixtures": 52,
-  "last_fixture": "2026-10-02",
-  "mean_hedged_usd_day": 7456.0,
-  "mean_unhedged_usd_day": 9059.0,
-  "n": 154,
-  "n_oos": 93,
+  "last_fixture": "2026-10-30",
+  "mean_hedged_usd_day": 7376.0,
+  "mean_unhedged_usd_day": 8690.0,
+  "n": 158,
+  "n_oos": 97,
   "oos_first_fixture": "2024-08-02",
   "residual_mean_usd_day": {
-   "route": 7499.0,
-   "size": 68.0,
-   "timing": -111.0
+   "route": 7526.0,
+   "size": 67.0,
+   "timing": -216.0
   },
   "residual_sd_usd_day": {
-   "route": 5076.0,
-   "size": 486.0,
-   "timing": 4553.0
+   "route": 5040.0,
+   "size": 480.0,
+   "timing": 4586.0
   },
   "residual_variance_share": {
-   "route": 0.547462,
-   "size": -0.000293,
-   "timing": 0.452832
+   "route": 0.541002,
+   "size": -0.000184,
+   "timing": 0.459181
   },
-  "sd_hedged_usd_day": 7251.0,
-  "sd_unhedged_usd_day": 9701.0,
+  "sd_hedged_usd_day": 7250.0,
+  "sd_unhedged_usd_day": 9910.0,
   "voyage": "C5"
  },
- "sources_line": "Banchero Costa weekly FFA assessments and spot tables (via Hellenic Shipping News); Baltic 5TC daily prints (handybulk.com, Reuters as republished); Himalaya Shipping monthly averages (SEC); voyage-tce-model engine. Retrieved to 2 December 2026."
+ "sources_line": "Banchero Costa weekly FFA assessments and spot tables (via Hellenic Shipping News); Baltic 5TC daily prints (handybulk.com, Reuters as republished); Himalaya Shipping monthly averages (SEC); voyage-tce-model engine. Retrieved to 8 December 2026."
 }

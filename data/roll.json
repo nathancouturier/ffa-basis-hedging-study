@@ -8,26 +8,26 @@
    "ci_note": null,
    "first": "2023-05",
    "horizon_months": 1,
-   "last": "2026-10",
+   "last": "2026-11",
    "mean_ci": {
     "block": 2,
-    "high": 2768.0,
-    "low": -252.0
+    "high": 2634.0,
+    "low": -314.0
    },
-   "mean_pct": 0.044035,
-   "mean_usd_day": 1103.0,
-   "median_usd_day": 1105.0,
-   "n": 42,
-   "n_naive": 41,
+   "mean_pct": 0.044068,
+   "mean_usd_day": 1120.0,
+   "median_usd_day": 1146.0,
+   "n": 43,
+   "n_naive": 42,
    "rmse_ci": {
-    "high": 6869.0,
-    "low": 4962.0
+    "high": 6892.0,
+    "low": 4984.0
    },
-   "rmse_ffa_paired_usd_day": 6035.0,
-   "rmse_naive_usd_day": 6408.0,
-   "rmse_ratio_ffa_to_naive": 0.942,
-   "rmse_usd_day": 5965.0,
-   "share_positive": 0.595238
+   "rmse_ffa_paired_usd_day": 5969.0,
+   "rmse_naive_usd_day": 6424.0,
+   "rmse_ratio_ffa_to_naive": 0.929,
+   "rmse_usd_day": 5902.0,
+   "share_positive": 0.604651
   },
   {
    "block": 3,
@@ -35,26 +35,26 @@
    "ci_note": null,
    "first": "2023-05",
    "horizon_months": 2,
-   "last": "2026-10",
+   "last": "2026-11",
    "mean_ci": {
     "block": 3,
-    "high": 4192.0,
-    "low": -420.0
+    "high": 4099.0,
+    "low": -380.0
    },
-   "mean_pct": 0.066629,
-   "mean_usd_day": 1663.0,
-   "median_usd_day": 178.0,
-   "n": 42,
-   "n_naive": 41,
+   "mean_pct": 0.060291,
+   "mean_usd_day": 1528.0,
+   "median_usd_day": -551.0,
+   "n": 43,
+   "n_naive": 42,
    "rmse_ci": {
-    "high": 9228.0,
-    "low": 6058.0
+    "high": 9337.0,
+    "low": 6242.0
    },
-   "rmse_ffa_paired_usd_day": 7843.0,
-   "rmse_naive_usd_day": 8856.0,
-   "rmse_ratio_ffa_to_naive": 0.886,
-   "rmse_usd_day": 7873.0,
-   "share_positive": 0.5
+   "rmse_ffa_paired_usd_day": 7775.0,
+   "rmse_naive_usd_day": 8819.0,
+   "rmse_ratio_ffa_to_naive": 0.882,
+   "rmse_usd_day": 7806.0,
+   "share_positive": 0.488372
   },
   {
    "block": 4,
@@ -62,26 +62,26 @@
    "ci_note": null,
    "first": "2023-05",
    "horizon_months": 3,
-   "last": "2026-10",
+   "last": "2026-11",
    "mean_ci": {
     "block": 4,
-    "high": 5785.0,
-    "low": -202.0
+    "high": 5745.0,
+    "low": -53.0
    },
-   "mean_pct": 0.111411,
-   "mean_usd_day": 2772.0,
-   "median_usd_day": 2194.0,
-   "n": 42,
-   "n_naive": 41,
+   "mean_pct": 0.101146,
+   "mean_usd_day": 2555.0,
+   "median_usd_day": 2087.0,
+   "n": 43,
+   "n_naive": 42,
    "rmse_ci": {
-    "high": 9740.0,
-    "low": 6352.0
+    "high": 9739.0,
+    "low": 6459.0
    },
-   "rmse_ffa_paired_usd_day": 8193.0,
-   "rmse_naive_usd_day": 8890.0,
+   "rmse_ffa_paired_usd_day": 8158.0,
+   "rmse_naive_usd_day": 8850.0,
    "rmse_ratio_ffa_to_naive": 0.922,
-   "rmse_usd_day": 8109.0,
-   "share_positive": 0.619048
+   "rmse_usd_day": 8076.0,
+   "share_positive": 0.604651
   }
  ],
  "errors": [
@@ -1218,6 +1218,33 @@
    "horizon_months": 3,
    "priced_on": "2026-07-27",
    "settlement_status": "complete"
+  },
+  {
+   "basket_t": 182000,
+   "contract": "2026-11",
+   "error_pct": 0.044901,
+   "error_usd_day": 1860.0,
+   "horizon_months": 1,
+   "priced_on": "2026-10-25",
+   "settlement_status": "complete"
+  },
+  {
+   "basket_t": 182000,
+   "contract": "2026-11",
+   "error_pct": -0.100137,
+   "error_usd_day": -4147.0,
+   "horizon_months": 2,
+   "priced_on": "2026-09-28",
+   "settlement_status": "complete"
+  },
+  {
+   "basket_t": 182000,
+   "contract": "2026-11",
+   "error_pct": -0.157819,
+   "error_usd_day": -6536.0,
+   "horizon_months": 3,
+   "priced_on": "2026-08-31",
+   "settlement_status": "complete"
   }
  ],
  "quarter_bias": {
@@ -1300,14 +1327,14 @@
   {
    "baskets": {
     "180000": 1,
-    "182000": 9
+    "182000": 10
    },
    "first": "2026-01",
-   "last": "2026-10",
-   "n": 10,
-   "roll_cost_pct": -0.058578,
-   "roll_cost_usd_day": -2151.0,
-   "ship_year_usd": -784946.0,
+   "last": "2026-11",
+   "n": 11,
+   "roll_cost_pct": -0.057191,
+   "roll_cost_usd_day": -2124.0,
+   "ship_year_usd": -775294.0,
    "statuses": [
     "complete"
    ],
@@ -1990,13 +2017,13 @@
    "usd_day_182": 36757.0
   },
   {
-   "coverage": 0.190476,
+   "coverage": 1.0,
    "month": "2026-11",
    "published_url": null,
-   "status": "estimated",
-   "usd_day_180": 38642.0,
-   "usd_day_182": 42144.0
+   "status": "complete",
+   "usd_day_180": 37914.0,
+   "usd_day_182": 41417.0
   }
  ],
- "sources_line": "Banchero Costa weekly FFA assessments; 5TC monthly settlements from daily prints and Himalaya Shipping's published averages (SEC). Retrieved to 2 December 2026."
+ "sources_line": "Banchero Costa weekly FFA assessments; 5TC monthly settlements from daily prints and Himalaya Shipping's published averages (SEC). Retrieved to 8 December 2026."
 }

@@ -300,11 +300,11 @@
    "reprints": [],
    "source": "Banchero Costa weekly market report 2026-W48, Dry bulk FFA assessments (Capesize)",
    "spot_kind": "printed",
-   "spot_on": "2026-11-27",
+   "spot_on": "2026-11-30",
    "spot_sources": [
-    "Banchero Costa weekly report"
+    "handybulk.com, Baltic Dry Index archive"
    ],
-   "spot_usd_day": 45558.0,
+   "spot_usd_day": 43951.0,
    "tenors": [
     {
      "kind": "month",
@@ -646,7 +646,7 @@
   },
   {
    "contango_share": 0.0,
-   "mean_slope_pct": -0.241704,
+   "mean_slope_pct": -0.242856,
    "n": 7,
    "spot_from": 40000.0,
    "spot_to": 45000.0
@@ -687,7 +687,7 @@
    "spot_to": 85000.0
   }
  ],
- "sources_line": "Banchero Costa weekly FFA assessments; Baltic 5TC prints; Amplify Commodity Trust filings (SEC). Retrieved to 2 December 2026.",
+ "sources_line": "Banchero Costa weekly FFA assessments; Baltic 5TC prints; Amplify Commodity Trust filings (SEC). Retrieved to 8 December 2026.",
  "td3c_strips": [
   {
    "as_of": "2023-06-30",

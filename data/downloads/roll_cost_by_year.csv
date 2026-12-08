@@ -2,7 +2,7 @@ strategy,year,n,contracts_on_180000_t,contracts_on_182000_t,roll_cost_usd_day,ro
 one-month long,2023,8,8,0,-2629.0,-0.132998,-959700.0
 one-month long,2024,12,12,0,690.0,0.030705,251972.0
 one-month long,2025,12,12,0,-1005.0,-0.046974,-366916.0
-one-month long,2026,10,1,9,-2151.0,-0.058578,-784946.0
+one-month long,2026,11,1,10,-2124.0,-0.057191,-775294.0
 front-quarter long,2023,2,2,0,-3729.0,-0.176004,-1361239.0
 front-quarter long,2024,4,4,0,1385.0,0.061615,505616.0
 front-quarter long,2025,4,4,0,-2167.0,-0.101276,-791077.0
