@@ -376,5 +376,14 @@
   "url": "https://www.sec.gov/Archives/edgar/data/1959455/000195945526000128/hsl2ndpressreleasenovembera.htm",
   "filed": "2026-11-10",
   "accession": "0001959455-26-000128"
+ },
+ {
+  "month": "2026-11",
+  "value_usd_day": 37914.0,
+  "basket_printed": "180",
+  "sentence": "Baltic 5TC 180 Capesize Index averaged US$37,914 during November 2026",
+  "url": "https://www.sec.gov/Archives/edgar/data/1959455/000195945526000145/hslpressreleasedecember102.htm",
+  "filed": "2026-12-10",
+  "accession": "0001959455-26-000145"
  }
 ]

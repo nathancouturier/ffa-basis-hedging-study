@@ -407,6 +407,202 @@
      "unit": "usd_day"
     }
    ]
+  },
+  {
+   "fund": "BDRY",
+   "as_of": "2026-12-16",
+   "captured_at": "2026-12-16T02:33:56.713Z",
+   "url": "https://amplifyetfs.com/BDRY-holdings/",
+   "header": [
+    "Name",
+    "Ticker",
+    "Market Value (%)",
+    "CUSIP",
+    "Lots",
+    "Market Value ($)"
+   ],
+   "rows": [
+    {
+     "name": "Capesize 5TC FFA 180kt Timecharter Average M Dec 26",
+     "cells": [
+      "Capesize 5TC FFA 180kt Timecharter Average M Dec 26",
+      "C5TCM Z26 INDEX",
+      "19.63%",
+      "C5TCM Z26",
+      "135",
+      "$5,587,110"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Capesize 5TC 180kt Timecharter Average M Jan 27",
+     "cells": [
+      "Capesize 5TC 180kt Timecharter Average M Jan 27",
+      "C5TCM F27 FISF INDEX",
+      "15.22%",
+      "C5TCM F27",
+      "145",
+      "$4,331,875"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Panamax 5TC FFA 82kt Timecharter Average M Dec 26",
+     "cells": [
+      "Panamax 5TC FFA 82kt Timecharter Average M Dec 26",
+      "P5TCM Z26 INDEX",
+      "15.19%",
+      "P5TCM Z26",
+      "200",
+      "$4,322,200"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Capesize 5TC 180kt Timecharter Average M Mar 27",
+     "cells": [
+      "Capesize 5TC 180kt Timecharter Average M Mar 27",
+      "C5TCM H27 GFII INDEX",
+      "14.90%",
+      "C5TCM H27",
+      "145",
+      "$4,239,655"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Capesize 5TC 180kt Timecharter Average M Feb 27",
+     "cells": [
+      "Capesize 5TC 180kt Timecharter Average M Feb 27",
+      "C5TCM G27 GFII INDEX",
+      "12.80%",
+      "C5TCM G27",
+      "145",
+      "$3,641,095"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Panamax 5TC FFA 82kt Timecharter Average M Mar 27",
+     "cells": [
+      "Panamax 5TC FFA 82kt Timecharter Average M Mar 27",
+      "P5TCM H27 GFII INDEX",
+      "10.81%",
+      "P5TCM H27",
+      "160",
+      "$3,076,000"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Panamax 5TC FFA 82kt Timecharter Average M Jan 27",
+     "cells": [
+      "Panamax 5TC FFA 82kt Timecharter Average M Jan 27",
+      "P5TCM F27 FISF INDEX",
+      "10.24%",
+      "P5TCM F27",
+      "160",
+      "$2,912,640"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Panamax 5TC FFA 82kt Timecharter Average M Feb 27",
+     "cells": [
+      "Panamax 5TC FFA 82kt Timecharter Average M Feb 27",
+      "P5TCM G27 COMT INDEX",
+      "9.80%",
+      "P5TCM G27",
+      "160",
+      "$2,788,640"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Supramax 58 TC FFA 58kt Timecharter Average M Dec 26",
+     "cells": [
+      "Supramax 58 TC FFA 58kt Timecharter Average M Dec 26",
+      "S58FM Z26 INDEX",
+      "4.22%",
+      "S58FM Z26",
+      "55",
+      "$1,201,530"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Supramax 58 TC FFA 58kt Timecharter Average M Jan 27",
+     "cells": [
+      "Supramax 58 TC FFA 58kt Timecharter Average M Jan 27",
+      "S58FM F27 FISF INDEX",
+      "2.64%",
+      "S58FM F27",
+      "40",
+      "$751,240"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Supramax 58 TC FFA 58kt Timecharter Average M Mar 27",
+     "cells": [
+      "Supramax 58 TC FFA 58kt Timecharter Average M Mar 27",
+      "S58FM H27 GFII INDEX",
+      "2.55%",
+      "S58FM H27",
+      "40",
+      "$726,160"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Supramax 58 TC FFA 58kt Timecharter Average M Feb 27",
+     "cells": [
+      "Supramax 58 TC FFA 58kt Timecharter Average M Feb 27",
+      "S58FM G27 GFII INDEX",
+      "2.38%",
+      "S58FM G27",
+      "40",
+      "$678,520"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    }
+   ]
   }
  ]
 }

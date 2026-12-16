@@ -104,47 +104,47 @@
  "commission_pct": 5.0,
  "curve": {
   "basket_t": 182000,
-  "date": "2026-11-30",
-  "source": "Banchero Costa weekly market report 2026-W48, Dry bulk FFA assessments",
+  "date": "2026-12-14",
+  "source": "Banchero Costa weekly market report 2026-W50, Dry bulk FFA assessments",
   "tenors": [
    {
     "period": "2026-12",
-    "usd_day": 40596.0
+    "usd_day": 44953.0
    },
    {
     "period": "2027-01",
-    "usd_day": 32121.0
+    "usd_day": 33460.0
    },
    {
     "period": "2027-02",
-    "usd_day": 26999.0
+    "usd_day": 29003.0
    },
    {
     "period": "2027-03",
-    "usd_day": 32507.0
+    "usd_day": 33296.0
    },
    {
     "period": "2027-04",
-    "usd_day": 35017.0
+    "usd_day": 36885.0
    },
    {
     "period": "2027-Q2",
-    "usd_day": 34972.0
+    "usd_day": 36829.0
    },
    {
     "period": "2027-Q3",
-    "usd_day": 34553.0
+    "usd_day": 35057.0
    },
    {
     "period": "2027-Q4",
-    "usd_day": 34596.0
+    "usd_day": 35114.0
    },
    {
     "period": "2028-Q1",
-    "usd_day": 26674.0
+    "usd_day": 27117.0
    }
   ],
-  "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Bancosta-Weekly-2026-48.pdf"
+  "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Bancosta-Weekly-2026-50.pdf"
  },
  "history": [
   {
@@ -24958,7 +24958,7 @@
    "voyage": "C5"
   }
  ],
- "sources_line": "Banchero Costa weekly FFA assessments (the latest cited curve and the historical fixtures); 5TC settlements from daily prints and Himalaya Shipping's averages (SEC); voyage-tce-model engine; Amplify Commodity Trust filings (SEC) for TD3C. Retrieved to 8 December 2026.",
+ "sources_line": "Banchero Costa weekly FFA assessments (the latest cited curve and the historical fixtures); 5TC settlements from daily prints and Himalaya Shipping's averages (SEC); voyage-tce-model engine; Amplify Commodity Trust filings (SEC) for TD3C. Retrieved to 16 December 2026.",
  "td3c_cargo_t": 270000.0,
  "td3c_strip": {
   "as_of": "2026-09-30",
@@ -24988,9 +24988,7 @@
   ]
  },
  "voyage_days": {
-  "5TC trip": 29.252,
-  "C3": 76.522,
-  "C5": 29.252
+  "5TC trip": null
  },
- "voyage_days_on": "2026-11-27"
+ "voyage_days_on": "2026-12-11"
 }

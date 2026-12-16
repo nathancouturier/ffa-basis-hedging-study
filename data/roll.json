@@ -1,6 +1,6 @@
 {
  "artifact": "roll",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-14",
  "bias": [
   {
    "block": 2,
@@ -2019,11 +2019,11 @@
   {
    "coverage": 1.0,
    "month": "2026-11",
-   "published_url": null,
+   "published_url": "https://www.sec.gov/Archives/edgar/data/1959455/000195945526000145/hslpressreleasedecember102.htm",
    "status": "complete",
    "usd_day_180": 37914.0,
    "usd_day_182": 41417.0
   }
  ],
- "sources_line": "Banchero Costa weekly FFA assessments; 5TC monthly settlements from daily prints and Himalaya Shipping's published averages (SEC). Retrieved to 8 December 2026."
+ "sources_line": "Banchero Costa weekly FFA assessments; 5TC monthly settlements from daily prints and Himalaya Shipping's published averages (SEC). Retrieved to 16 December 2026."
 }

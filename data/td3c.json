@@ -1,6 +1,6 @@
 {
  "artifact": "td3c",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-15",
  "breakwave": [
   {
    "btfi_points": 1179.0,
@@ -421,6 +421,12 @@
    "date": "2026-12-01",
    "td3c_usd_t": 204.88,
    "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/BreakwaveTankersDecember12026Report.pdf"
+  },
+  {
+   "btfi_points": 11450.0,
+   "date": "2026-12-15",
+   "td3c_usd_t": 163.12,
+   "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/BreakwaveTankersDecember152026Report.pdf"
   }
  ],
  "breakwave_statement": {
@@ -1228,9 +1234,10 @@
    "fixture_url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/BreakwaveTankersDecember12026Report.pdf",
    "fixture_usd_t": 204.88,
    "print_dates": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-15"
    ],
-   "prints": 1,
+   "prints": 2,
    "settlement_estimate_usd_t": null
   }
  },
@@ -1279,9 +1286,9 @@
   },
   "2026": {
    "consistent": false,
-   "dispersion": 0.0408,
+   "dispersion": 0.0462,
    "min_pairs": 4,
-   "n": 16,
+   "n": 17,
    "tolerance": 0.02
   }
  },
@@ -1571,11 +1578,11 @@
   "2026-12": {
    "flagged_weeks": 0,
    "month_to_date": true,
-   "weeks": 1,
-   "ws_points": 987.81
+   "weeks": 2,
+   "ws_points": 981.4
   }
  },
- "sources_line": "Baltic Exchange weekly tanker reports; Breakwave Advisors tanker reports (via Hellenic Shipping News); Amplify Commodity Trust filings (SEC); EIA. Retrieved to 8 December 2026.",
+ "sources_line": "Baltic Exchange weekly tanker reports; Breakwave Advisors tanker reports (via Hellenic Shipping News); Amplify Commodity Trust filings (SEC); EIA. Retrieved to 16 December 2026.",
  "statement_check": {
   "date": "2026-04-07",
   "discount": 0.5,
@@ -5300,6 +5307,20 @@
    "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-49.html",
    "week": "2026-12-04",
    "ws_points": 987.81
+  },
+  {
+   "assessed_day": null,
+   "note": null,
+   "source": "www.hellenicshippingnews.com",
+   "tce_usd_day": 1035219.0,
+   "td34_assessed_day": null,
+   "td34_tce_usd_day": 282059.0,
+   "td34_ws_points": 288.63,
+   "thin_market": false,
+   "thin_reason": null,
+   "url": "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/",
+   "week": "2026-12-11",
+   "ws_points": 975.0
   }
  ]
 }
