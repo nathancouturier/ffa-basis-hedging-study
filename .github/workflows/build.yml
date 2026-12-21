@@ -42,6 +42,8 @@ jobs:
         run: make gate PYTHON=python
       - name: Browser check
         run: |
+          # Microsoft's package list is not needed here, and when it is down it fails the install.
+          sudo rm -f /etc/apt/sources.list.d/microsoft*
           npm install --no-save playwright@1.63.0
           npx playwright install --with-deps chromium
           python scripts/serve.py --port 8150 &

@@ -273,28 +273,37 @@ async function checkLab(browser, opts) {
   const errors = watch(page, "lab");
   const tenors = Object.fromEntries(lab.curve.tenors.map((t) => [t.period, t.usd_day]));
   const priceOf = (m) => tenors[m] ?? tenors[engine.quarter_of(m)];
+  // Dates follow the data, because the curve rolls every month: a voyage from the month after the curve's
+  // date, a TD3C cargo in the last month the SEC strip marks, and a month after the last one priced.
+  const nextMonth = (m) => (m.slice(5) === "12" ? `${Number(m.slice(0, 4)) + 1}-01` : `${m.slice(0, 5)}${String(Number(m.slice(5)) + 1).padStart(2, "0")}`);
+  const lastPriced = lab.curve.tenors.map((t) => (t.period.includes("Q") ? engine.quarter_months(t.period)[2] : t.period)).sort().at(-1);
+  const start = `${nextMonth(lab.curve.date.slice(0, 7))}-08`;
+  const beyond = `${nextMonth(lastPriced)}-20`;
+  const tdMonth = lab.td3c_strip?.months?.at(-1)?.month;
 
   async function read() {
     return page.evaluate(() => [...document.querySelectorAll("#view-lab .locked .figure")].map((el) => el.textContent));
   }
 
   // 1. defaults: C5 from a month after the curve's date, owner, k = 1
-  await page.goto(`${opts.base}#/lab?voyage=C5&role=owner&start=2026-12-08`, { waitUntil: "networkidle" });
+  await page.goto(`${opts.base}#/lab?voyage=C5&role=owner&start=${start}`, { waitUntil: "networkidle" });
   await settle(page, "lab");
   let days = lab.voyage_days.C5;
-  let weights = engine.month_days("2026-12-08", days);
+  let weights = engine.month_days(start, days);
   let f0 = engine.strip_price(weights, Object.fromEntries(weights.map((w) => [w.month, priceOf(w.month)])));
   let o = engine.outcome("owner", f0, f0, f0, days, lab.commission_pct, 1);
   let figs = await read();
   check(Math.abs(figure(figs[0]) - f0) <= TOLERANCE, `lab: F0 ${figs[0]} against the engine's ${f0.toFixed(2)}`);
-  check(Math.abs(figure(figs[1]) * 1e6 - o.locked_usd) <= 0.005e6, `lab: locked ${figs[1]} against the engine's ${o.locked_usd.toFixed(0)}`);
+  // The page writes USD 1.23 million from a million up and the full figure below it
+  const unit = /million/.test(figs[1]) ? 1e6 : 1;
+  check(Math.abs(figure(figs[1]) * unit - o.locked_usd) <= (unit === 1 ? 0.5 : 0.005e6), `lab: locked ${figs[1]} against the engine's ${o.locked_usd.toFixed(0)}`);
   check(Math.abs(figure(figs[2]) - o.size_days) <= 0.005, `lab: FFA days ${figs[2]} against the engine's ${o.size_days.toFixed(3)}`);
 
   // 2. a C3 charterer: the scenario table's total equals the engine's at the first scenario
-  await page.goto(`${opts.base}#/lab?voyage=C3&role=charterer&start=2026-12-08`, { waitUntil: "networkidle" });
+  await page.goto(`${opts.base}#/lab?voyage=C3&role=charterer&start=${start}`, { waitUntil: "networkidle" });
   await settle(page, "lab");
   days = lab.voyage_days.C3;
-  weights = engine.month_days("2026-12-08", days);
+  weights = engine.month_days(start, days);
   f0 = engine.strip_price(weights, Object.fromEntries(weights.map((w) => [w.month, priceOf(w.month)])));
   figs = await read();
   check(Math.abs(figure(figs[0]) - f0) <= TOLERANCE, `lab: C3 F0 ${figs[0]} against the engine's ${f0.toFixed(2)}`);
@@ -318,13 +327,13 @@ async function checkLab(browser, opts) {
   check(/open=[^&]*scenario/.test(hash), `lab: opening a step does not reach the hash (${hash})`);
 
   // 4. the hedge ratio k resizes the paper column of the per-month table, not the voyage's days
-  await page.goto(`${opts.base}#/lab?voyage=C5&role=owner&start=2026-12-08&open=paper`, { waitUntil: "networkidle" });
+  await page.goto(`${opts.base}#/lab?voyage=C5&role=owner&start=${start}&open=paper`, { waitUntil: "networkidle" });
   await settle(page, "lab");
   const k = 0.8;
   await page.fill('#view-lab input[id^="lab-k"]', String(k));
   await page.waitForTimeout(250);
   days = lab.voyage_days.C5;
-  weights = engine.month_days("2026-12-08", days);
+  weights = engine.month_days(start, days);
   const lots = engine.hedge_lots(weights, lab.commission_pct, k);
   const kt = await page.evaluate(() => {
     const rows = [...document.querySelectorAll("#lab-step-paper .price-table tbody tr")];
@@ -348,9 +357,9 @@ async function checkLab(browser, opts) {
   await page.waitForTimeout(150);
 
   // 5. TD3C on the SEC strip
-  await page.goto(`${opts.base}#/lab?voyage=TD3C&role=owner&start=2026-12-08`, { waitUntil: "networkidle" });
+  await page.goto(`${opts.base}#/lab?voyage=TD3C&role=owner&start=${tdMonth ?? start.slice(0, 7)}-08`, { waitUntil: "networkidle" });
   await settle(page, "lab");
-  const mark = lab.td3c_strip?.months?.find((m) => m.month === "2026-12");
+  const mark = lab.td3c_strip?.months?.find((m) => m.month === tdMonth);
   if (mark) {
     const t = engine.td3c_outcome("owner", mark.usd_t, mark.usd_t, mark.usd_t, lab.td3c_cargo_t, 1);
     figs = await read();
@@ -359,14 +368,14 @@ async function checkLab(browser, opts) {
   }
 
   // 6. a month without a price leaves an empty required field and says so
-  await page.goto(`${opts.base}#/lab?voyage=C3&role=owner&start=2027-11-20`, { waitUntil: "networkidle" });
+  await page.goto(`${opts.base}#/lab?voyage=C3&role=owner&start=${beyond}`, { waitUntil: "networkidle" });
   await settle(page, "lab");
   const missing = await page.evaluate(() => document.querySelector("#view-lab .problem")?.textContent || "");
   check(/No price for/.test(missing), "lab: a month beyond the curve does not ask for a price");
 
   // 7. switching the voyage to TD3C re-labels the scenario's settlement in USD a tonne, drops one typed in
   // USD a day, and a settlement far above F0 (a unit slip) is called out
-  await page.goto(`${opts.base}#/lab?voyage=C5&role=owner&start=2026-12-08&open=exposure,scenario`, { waitUntil: "networkidle" });
+  await page.goto(`${opts.base}#/lab?voyage=C5&role=owner&start=${start}&open=exposure,scenario`, { waitUntil: "networkidle" });
   await settle(page, "lab");
   await page.fill("#lab-step-scenario input", "60000");
   await page.waitForTimeout(200);
@@ -382,11 +391,16 @@ async function checkLab(browser, opts) {
   check(sc.value === "", `lab: a settlement typed in USD a day survives the switch to TD3C (${sc.value})`);
   check(!sc.yours, "lab: the scenario table keeps a settlement typed in the other unit");
   check(!/basis bands/.test(sc.text), "lab: the TD3C scenario step still mentions basis bands");
-  await page.fill("#lab-step-scenario input", "60000");
-  await page.waitForTimeout(250);
-  const warn = await page.evaluate(() => [...document.querySelectorAll("#view-lab .problem")].map((el) => el.textContent).join(" "));
-  check(/five times F0/.test(warn), "lab: a TD3C settlement far above F0 raises no warning");
-  await page.fill("#lab-step-scenario input", "");
+  if (tdMonth) {
+    // The SEC strip marks other months than the 5TC curve prices, so the cargo loads in a marked one
+    await page.goto(`${opts.base}#/lab?voyage=TD3C&role=owner&start=${tdMonth}-08&open=exposure,scenario`, { waitUntil: "networkidle" });
+    await settle(page, "lab");
+    await page.fill("#lab-step-scenario input", "60000");
+    await page.waitForTimeout(250);
+    const warn = await page.evaluate(() => [...document.querySelectorAll("#view-lab .problem")].map((el) => el.textContent).join(" "));
+    check(/five times F0/.test(warn), "lab: a TD3C settlement far above F0 raises no warning");
+    await page.fill("#lab-step-scenario input", "");
+  }
   for (const e of errors) failures.push(e);
   await ctx.close();
   void constants;

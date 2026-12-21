@@ -892,15 +892,18 @@ def td3c_artifact(panel: dict[str, Any], results: dict[str, Any], as_of: str) ->
 
 def lab_defaults(panel: dict[str, Any], results: dict[str, Any]) -> dict[str, Any]:
     latest = results["curves"][-1] if results["curves"] else None
-    last_friday = max(panel["routes"]) if panel["routes"] else None
-    days = {}
-    if last_friday:
-        from . import hedge
+    from . import hedge
 
-        for route in ("C3", "C5"):
-            v = hedge.voyage_on(panel, route, last_friday)
-            if v:
-                days[route] = round(v["days"], 3)
+    # The latest Friday on which both voyages can be priced: a week whose rates or bunkers are not
+    # out yet is skipped, so the lab always has its default voyage days.
+    days: dict[str, float] = {}
+    days_on = None
+    for friday in sorted(panel["routes"], reverse=True):
+        voyages = {route: hedge.voyage_on(panel, route, friday) for route in ("C3", "C5")}
+        if all(voyages.values()):
+            days = {route: round(v["days"], 3) for route, v in voyages.items()}
+            days_on = friday
+            break
     bwet = td3c.quarter_end_strips(panel["sec_marks"])
     return {
         "artifact": "lab",
@@ -914,7 +917,7 @@ def lab_defaults(panel: dict[str, Any], results: dict[str, Any]) -> dict[str, An
             "url": panel["curves"][latest["date"]].get("url"),
         },
         "voyage_days": dict(days, **{"5TC trip": days.get("C5")}),
-        "voyage_days_on": last_friday,
+        "voyage_days_on": days_on,
         "commission_pct": engine.CAPESIZE_COMMISSION_PCT,
         "td3c_strip": bwet[-1] if bwet else None,
         "td3c_cargo_t": td3c.CARGO_T,

@@ -24988,7 +24988,9 @@
   ]
  },
  "voyage_days": {
-  "5TC trip": null
+  "5TC trip": 29.252,
+  "C3": 76.522,
+  "C5": 29.252
  },
- "voyage_days_on": "2026-12-11"
+ "voyage_days_on": "2026-11-27"
 }
