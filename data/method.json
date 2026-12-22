@@ -162,11 +162,11 @@
   },
   "td3c_sources": {
    "Baltic Exchange weekly tanker report": 194,
-   "www.hellenicshippingnews.com": 1
+   "www.hellenicshippingnews.com": 2
   },
-  "td3c_weekly": 195,
+  "td3c_weekly": 196,
   "td3c_weekly_first": "2023-01-06",
-  "td3c_weekly_last": "2026-12-11"
+  "td3c_weekly_last": "2026-12-18"
  },
  "ederington": {
   "first": "2021-01-15",
@@ -5215,7 +5215,7 @@
    "note": "a 2026 price and its settlement move by the same fixed USD 3,503, so forecast errors cannot change"
   }
  ],
- "sources_line": "Baltic Exchange Guide to Market Benchmarks v8.8 and v7.09; EEX and ICE contract specifications; every source in the manifest. Retrieved to 16 December 2026.",
+ "sources_line": "Baltic Exchange Guide to Market Benchmarks v8.8 and v7.09; EEX and ICE contract specifications; every source in the manifest. Retrieved to 22 December 2026.",
  "validation": [
   {
    "error": 0.0,

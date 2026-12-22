@@ -603,6 +603,338 @@
      "unit": "usd_day"
     }
    ]
+  },
+  {
+   "fund": "BDRY",
+   "as_of": "2026-12-22",
+   "captured_at": "2026-12-22T14:22:15.011Z",
+   "url": "https://amplifyetfs.com/BDRY-holdings/",
+   "header": [
+    "Name",
+    "Ticker",
+    "Market Value (%)",
+    "CUSIP",
+    "Lots",
+    "Market Value ($)"
+   ],
+   "rows": [
+    {
+     "name": "Capesize 5TC FFA 180kt Timecharter Average M Dec 26",
+     "cells": [
+      "Capesize 5TC FFA 180kt Timecharter Average M Dec 26",
+      "C5TCM Z26 INDEX",
+      "19.07%",
+      "C5TCM Z26",
+      "135",
+      "$5,818,500"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Capesize 5TC 180kt Timecharter Average M Jan 27",
+     "cells": [
+      "Capesize 5TC 180kt Timecharter Average M Jan 27",
+      "C5TCM F27 FISF INDEX",
+      "17.54%",
+      "C5TCM F27",
+      "155",
+      "$5,352,460"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Capesize 5TC 180kt Timecharter Average M Mar 27",
+     "cells": [
+      "Capesize 5TC 180kt Timecharter Average M Mar 27",
+      "C5TCM H27 GFII INDEX",
+      "16.21%",
+      "C5TCM H27",
+      "155",
+      "$4,945,120"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Capesize 5TC 180kt Timecharter Average M Feb 27",
+     "cells": [
+      "Capesize 5TC 180kt Timecharter Average M Feb 27",
+      "C5TCM G27 GFII INDEX",
+      "14.35%",
+      "C5TCM G27",
+      "155",
+      "$4,377,665"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Panamax 5TC FFA 82kt Timecharter Average M Dec 26",
+     "cells": [
+      "Panamax 5TC FFA 82kt Timecharter Average M Dec 26",
+      "P5TCM Z26 INDEX",
+      "14.18%",
+      "P5TCM Z26",
+      "200",
+      "$4,327,200"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Panamax 5TC FFA 82kt Timecharter Average M Mar 27",
+     "cells": [
+      "Panamax 5TC FFA 82kt Timecharter Average M Mar 27",
+      "P5TCM H27 GFII INDEX",
+      "12.41%",
+      "P5TCM H27",
+      "190",
+      "$3,786,510"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Panamax 5TC FFA 82kt Timecharter Average M Jan 27",
+     "cells": [
+      "Panamax 5TC FFA 82kt Timecharter Average M Jan 27",
+      "P5TCM F27 FISF INDEX",
+      "11.79%",
+      "P5TCM F27",
+      "190",
+      "$3,596,510"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Panamax 5TC FFA 82kt Timecharter Average M Feb 27",
+     "cells": [
+      "Panamax 5TC FFA 82kt Timecharter Average M Feb 27",
+      "P5TCM G27 COMT INDEX",
+      "11.05%",
+      "P5TCM G27",
+      "190",
+      "$3,371,740"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Supramax 58 TC FFA 58kt Timecharter Average M Dec 26",
+     "cells": [
+      "Supramax 58 TC FFA 58kt Timecharter Average M Dec 26",
+      "S58FM Z26 INDEX",
+      "3.94%",
+      "S58FM Z26",
+      "55",
+      "$1,202,795"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Supramax 58 TC FFA 58kt Timecharter Average M Jan 27",
+     "cells": [
+      "Supramax 58 TC FFA 58kt Timecharter Average M Jan 27",
+      "S58FM F27 FISF INDEX",
+      "2.76%",
+      "S58FM F27",
+      "45",
+      "$843,030"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Supramax 58 TC FFA 58kt Timecharter Average M Mar 27",
+     "cells": [
+      "Supramax 58 TC FFA 58kt Timecharter Average M Mar 27",
+      "S58FM H27 GFII INDEX",
+      "2.73%",
+      "S58FM H27",
+      "45",
+      "$833,085"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "Supramax 58 TC FFA 58kt Timecharter Average M Feb 27",
+     "cells": [
+      "Supramax 58 TC FFA 58kt Timecharter Average M Feb 27",
+      "S58FM G27 GFII INDEX",
+      "2.49%",
+      "S58FM G27",
+      "45",
+      "$759,555"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    }
+   ]
+  },
+  {
+   "fund": "BWET",
+   "as_of": "2026-12-22",
+   "captured_at": "2026-12-22T14:23:16.159Z",
+   "url": "https://amplifyetfs.com/BWET-holdings/",
+   "header": [
+    "Name",
+    "Ticker",
+    "Market Value (%)",
+    "CUSIP",
+    "Lots",
+    "Market Value ($)"
+   ],
+   "rows": [
+    {
+     "name": "TD3C FFA 270kt Middle East Gulf to China USD/MT M Jan 27",
+     "cells": [
+      "TD3C FFA 270kt Middle East Gulf to China USD/MT M Jan 27",
+      "DD3CM F27 INDEX",
+      "31.26%",
+      "DD3CM F27",
+      "180",
+      "$24,543,900"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_t"
+    },
+    {
+     "name": "TD3C FFA 270kt Middle East Gulf to China USD/MT M Feb 27",
+     "cells": [
+      "TD3C FFA 270kt Middle East Gulf to China USD/MT M Feb 27",
+      "DD3CM G27 INDEX",
+      "29.90%",
+      "DD3CM G27",
+      "190",
+      "$23,478,300"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_t"
+    },
+    {
+     "name": "TD3C FFA 270kt Middle East Gulf to China USD/MT M Dec 26",
+     "cells": [
+      "TD3C FFA 270kt Middle East Gulf to China USD/MT M Dec 26",
+      "DD3CM Z26 INDEX",
+      "29.36%",
+      "DD3CM Z26",
+      "137",
+      "$23,051,894"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_t"
+    },
+    {
+     "name": "TD3C FFA 270kt Middle East Gulf to China USD/MT Mar 27",
+     "cells": [
+      "TD3C FFA 270kt Middle East Gulf to China USD/MT Mar 27",
+      "DD3CM H27 INDEX",
+      "26.08%",
+      "DD3CM H27",
+      "190",
+      "$20,479,150"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_t"
+    },
+    {
+     "name": "TD20 FFA 130kt West Africa to Continent USD/MT M Jan 27",
+     "cells": [
+      "TD20 FFA 130kt West Africa to Continent USD/MT M Jan 27",
+      "DD20M F27 INDEX",
+      "3.75%",
+      "DD20M F27",
+      "60",
+      "$2,947,380"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "TD20 FFA 130kt West Africa to Continent USD/MT M Feb 27",
+     "cells": [
+      "TD20 FFA 130kt West Africa to Continent USD/MT M Feb 27",
+      "DD20M G27 INDEX",
+      "2.92%",
+      "DD20M G27",
+      "55",
+      "$2,290,420"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "TD20 FFA 130kt West Africa to Continent USD/MT M Dec 26",
+     "cells": [
+      "TD20 FFA 130kt West Africa to Continent USD/MT M Dec 26",
+      "DD20M Z26 INDEX",
+      "2.10%",
+      "DD20M Z26",
+      "25",
+      "$1,651,425"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    },
+    {
+     "name": "TD20 FFA 130kt West Africa to Continent USD/MT M Mar 27",
+     "cells": [
+      "TD20 FFA 130kt West Africa to Continent USD/MT M Mar 27",
+      "DD20M H27 INDEX",
+      "1.99%",
+      "DD20M H27",
+      "45",
+      "$1,560,555"
+     ],
+     "quantity": null,
+     "market_value": null,
+     "price": null,
+     "unit": "usd_day"
+    }
+   ]
   }
  ]
 }

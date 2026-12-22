@@ -87,7 +87,7 @@ no level columns in the downloads except the SEC marks.
 | Exact settlement months (complete or published), 180,000 t | 43 |
 | Days in the pooled daily 5TC | 1108 |
 | Hedge observations (voyage, horizon, fixtures) | 5TC trip 1m 158, 5TC trip 2m 161, 5TC trip 3m 129, C3 1m 134, C3 2m 127, C3 3m 125, C5 1m 158, C5 2m 161, C5 3m 129 |
-| TD3C weekly prints | 195 (2023-01-06 to 2026-12-11) |
+| TD3C weekly prints | 196 (2023-01-06 to 2026-12-18) |
 | Breakwave tanker reports | 71 |
 | SEC quarter ends | BDRY 35, BWET 14 |
 

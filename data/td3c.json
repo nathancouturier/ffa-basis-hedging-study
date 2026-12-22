@@ -1,6 +1,6 @@
 {
  "artifact": "td3c",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-18",
  "breakwave": [
   {
    "btfi_points": 1179.0,
@@ -1578,11 +1578,11 @@
   "2026-12": {
    "flagged_weeks": 0,
    "month_to_date": true,
-   "weeks": 2,
-   "ws_points": 981.4
+   "weeks": 3,
+   "ws_points": 882.81
   }
  },
- "sources_line": "Baltic Exchange weekly tanker reports; Breakwave Advisors tanker reports (via Hellenic Shipping News); Amplify Commodity Trust filings (SEC); EIA. Retrieved to 16 December 2026.",
+ "sources_line": "Baltic Exchange weekly tanker reports; Breakwave Advisors tanker reports (via Hellenic Shipping News); Amplify Commodity Trust filings (SEC); EIA. Retrieved to 22 December 2026.",
  "statement_check": {
   "date": "2026-04-07",
   "discount": 0.5,
@@ -5321,6 +5321,20 @@
    "url": "https://www.hellenicshippingnews.com/tankers-vlccs-lost-more-ground-last-week/",
    "week": "2026-12-11",
    "ws_points": 975.0
+  },
+  {
+   "assessed_day": null,
+   "note": null,
+   "source": "www.hellenicshippingnews.com",
+   "tce_usd_day": 717338.0,
+   "td34_assessed_day": null,
+   "td34_tce_usd_day": 254516.0,
+   "td34_ws_points": 261.88,
+   "thin_market": false,
+   "thin_reason": null,
+   "url": "https://www.hellenicshippingnews.com/vlcc-market-in-decline/",
+   "week": "2026-12-18",
+   "ws_points": 685.63
   }
  ]
 }
