@@ -77,15 +77,15 @@ no level columns in the downloads except the SEC marks.
 
 | Item | Value |
 |---|---|
-| First and last FFA curve | 2021-01-08 and 2026-12-14 |
-| FFA curves by year | 2021: 49, 2022: 45, 2023: 47, 2024: 46, 2025: 40, 2026: 45 |
-| Banchero Costa issues read | 336 (138 with at least one table read by OCR) |
+| First and last FFA curve | 2021-01-08 and 2026-12-21 |
+| FFA curves by year | 2021: 49, 2022: 45, 2023: 47, 2024: 46, 2025: 40, 2026: 46 |
+| Banchero Costa issues read | 337 (139 with at least one table read by OCR) |
 | FFA tenors read by OCR that reproduce their printed week-on-week change (the rest are left out) | 423 of 440 |
 | Monthly settlements by year | 2020: 7 estimated; 2021: 12 estimated; 2022: 12 estimated; 2023: 1 complete, 4 estimated, 7 published; 2024: 12 published; 2025: 12 published; 2026: 11 complete |
 | Complete settlement months (the study's own average of every publication day) | 12 on the 180,000 t basket (July 2023; January to November 2026); 11 of them also on the 182,000 t basket |
 | Published settlement months (Himalaya Shipping, SEC) | May to June 2023; August 2023 to December 2025 |
 | Exact settlement months (complete or published), 180,000 t | 43 |
-| Days in the pooled daily 5TC | 1108 |
+| Days in the pooled daily 5TC | 1109 |
 | Hedge observations (voyage, horizon, fixtures) | 5TC trip 1m 158, 5TC trip 2m 161, 5TC trip 3m 129, C3 1m 134, C3 2m 127, C3 3m 125, C5 1m 158, C5 2m 161, C5 3m 129 |
 | TD3C weekly prints | 196 (2023-01-06 to 2026-12-18) |
 | Breakwave tanker reports | 71 |
@@ -93,7 +93,7 @@ no level columns in the downloads except the SEC marks.
 
 ## Quality control (written by scripts/build.py)
 
-- Reprints compared: 1704 tenor pairs; 362 differ by more than 10 percent. The previous-week column is a later re-assessment, not a copy; the first print is used and the latest is a sensitivity.
+- Reprints compared: 1713 tenor pairs; 362 differ by more than 10 percent. The previous-week column is a later re-assessment, not a copy; the first print is used and the latest is a sensitivity.
 - SEC comparisons within three days of a quarter end: 50, of which 5 differ by more than 10 percent (listed in data/method.json, qc).
 - One-week moves flagged: 85.
 - Repeated pages (an issue reprinting the previous assessment under new dates), not used: 2022-W50 (dated 2022-12-19, same figures as 2022-12-12), 2023-W20 (dated 2023-05-22, same figures as 2023-05-15), 2024-W11 (dated 2024-03-18, same figures as 2024-03-11), 2025-W12 (dated 2025-03-24, same figures as 2025-03-17), 2025-W28 (dated 2025-07-14, same figures as 2025-06-30), 2025-W29 (dated 2025-07-21, same figures as 2025-07-14), 2025-W32 (dated 2025-08-11, same figures as 2025-08-04).

@@ -1,6 +1,6 @@
 {
  "artifact": "roll",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-21",
  "bias": [
   {
    "block": 2,
@@ -2025,5 +2025,5 @@
    "usd_day_182": 41417.0
   }
  ],
- "sources_line": "Banchero Costa weekly FFA assessments; 5TC monthly settlements from daily prints and Himalaya Shipping's published averages (SEC). Retrieved to 22 December 2026."
+ "sources_line": "Banchero Costa weekly FFA assessments; 5TC monthly settlements from daily prints and Himalaya Shipping's published averages (SEC). Retrieved to 29 December 2026."
 }

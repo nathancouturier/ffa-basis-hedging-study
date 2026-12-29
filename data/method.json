@@ -1,6 +1,6 @@
 {
  "artifact": "method",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-21",
  "conventions": [
   {
    "name": "5TC basket, 180,000 t (to 24 December 2025)",
@@ -64,9 +64,9 @@
   "complete_months": "July 2023; January to November 2026",
   "complete_months_180": 12,
   "complete_months_182": 11,
-  "daily_days": 1108,
+  "daily_days": 1109,
   "daily_implied_days": 230,
-  "daily_printed_days": 878,
+  "daily_printed_days": 879,
   "exact_months_180": 43,
   "exact_months_182": 11,
   "ffa_weeks_by_year": {
@@ -75,7 +75,7 @@
    "2023": 47,
    "2024": 46,
    "2025": 40,
-   "2026": 45
+   "2026": 46
   },
   "first_ffa_week": "2021-01-08",
   "hedge_observations": [
@@ -125,13 +125,13 @@
     "voyage": "C5"
    }
   ],
-  "issues_read": 336,
-  "last_ffa_week": "2026-12-14",
+  "issues_read": 337,
+  "last_ffa_week": "2026-12-21",
   "ocr_ffa_tenors": {
    "kept": 423,
    "read": 440
   },
-  "ocr_issues": 138,
+  "ocr_issues": 139,
   "published_months": "May to June 2023; August 2023 to December 2025",
   "sec_quarter_ends_bdry": 35,
   "sec_quarter_ends_bwet": 14,
@@ -173,11 +173,11 @@
   "hedge_ratio": 0.962212,
   "last": "2026-10-12",
   "n": 106.0,
-  "pairs_considered": 271,
+  "pairs_considered": 272,
   "pairs_dropped": {
    "basket_changed": 0,
    "no_next_month_tenor": 11,
-   "no_same_day_spot": 122,
+   "no_same_day_spot": 123,
    "not_7_days_apart": 32
   },
   "pairs_implied_spot": 21,
@@ -324,11 +324,11 @@
    "title": "The daily 5TC is public in full only from January 2026"
   },
   {
-   "text": "Banchero Costa's weekly (mostly Monday) Capesize FFA assessments as Hellenic Shipping News republishes them, 8 January 2021 to 14 December 2026, with gaps where issues were not reachable. The next issue's previous-week column is a re-assessment; the study uses first prints and shows the latest as a sensitivity.",
+   "text": "Banchero Costa's weekly (mostly Monday) Capesize FFA assessments as Hellenic Shipping News republishes them, 8 January 2021 to 21 December 2026, with gaps where issues were not reachable. The next issue's previous-week column is a re-assessment; the study uses first prints and shows the latest as a sensitivity.",
    "title": "The forward curve is one broker's weekly assessment"
   },
   {
-   "text": "138 of 336 issues had at least one table set in fonts that do not extract as text. A row read by OCR is kept only if it reproduces its own printed week-on-week change (bunkers: the printed spread between grades).",
+   "text": "139 of 337 issues had at least one table set in fonts that do not extract as text. A row read by OCR is kept only if it reproduces its own printed week-on-week change (bunkers: the printed spread between grades).",
    "title": "Some tables were read by OCR"
   },
   {
@@ -5215,7 +5215,7 @@
    "note": "a 2026 price and its settlement move by the same fixed USD 3,503, so forecast errors cannot change"
   }
  ],
- "sources_line": "Baltic Exchange Guide to Market Benchmarks v8.8 and v7.09; EEX and ICE contract specifications; every source in the manifest. Retrieved to 22 December 2026.",
+ "sources_line": "Baltic Exchange Guide to Market Benchmarks v8.8 and v7.09; EEX and ICE contract specifications; every source in the manifest. Retrieved to 29 December 2026.",
  "validation": [
   {
    "error": 0.0,

@@ -104,47 +104,47 @@
  "commission_pct": 5.0,
  "curve": {
   "basket_t": 182000,
-  "date": "2026-12-14",
-  "source": "Banchero Costa weekly market report 2026-W50, Dry bulk FFA assessments",
+  "date": "2026-12-21",
+  "source": "Banchero Costa weekly market report 2026-W51, Dry bulk FFA assessments",
   "tenors": [
    {
     "period": "2026-12",
-    "usd_day": 44953.0
+    "usd_day": 46603.0
    },
    {
     "period": "2027-01",
-    "usd_day": 33460.0
+    "usd_day": 38035.0
    },
    {
     "period": "2027-02",
-    "usd_day": 29003.0
+    "usd_day": 31746.0
    },
    {
     "period": "2027-03",
-    "usd_day": 33296.0
+    "usd_day": 35407.0
    },
    {
     "period": "2027-04",
-    "usd_day": 36885.0
+    "usd_day": 38053.0
    },
    {
     "period": "2027-Q2",
-    "usd_day": 36829.0
+    "usd_day": 37899.0
    },
    {
     "period": "2027-Q3",
-    "usd_day": 35057.0
+    "usd_day": 35453.0
    },
    {
     "period": "2027-Q4",
-    "usd_day": 35114.0
+    "usd_day": 35467.0
    },
    {
     "period": "2028-Q1",
-    "usd_day": 27117.0
+    "usd_day": 27528.0
    }
   ],
-  "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Bancosta-Weekly-2026-50.pdf"
+  "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Bancosta-Weekly-2026-51.pdf"
  },
  "history": [
   {
@@ -24958,7 +24958,7 @@
    "voyage": "C5"
   }
  ],
- "sources_line": "Banchero Costa weekly FFA assessments (the latest cited curve and the historical fixtures); 5TC settlements from daily prints and Himalaya Shipping's averages (SEC); voyage-tce-model engine; Amplify Commodity Trust filings (SEC) for TD3C. Retrieved to 22 December 2026.",
+ "sources_line": "Banchero Costa weekly FFA assessments (the latest cited curve and the historical fixtures); 5TC settlements from daily prints and Himalaya Shipping's averages (SEC); voyage-tce-model engine; Amplify Commodity Trust filings (SEC) for TD3C. Retrieved to 29 December 2026.",
  "td3c_cargo_t": 270000.0,
  "td3c_strip": {
   "as_of": "2026-09-30",

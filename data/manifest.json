@@ -2,14 +2,14 @@
  "artifact": "manifest",
  "as_of": {
   "breakwave": "2026-12-15",
-  "daily_5tc": "2026-12-11",
-  "ffa_curve": "2026-12-14",
+  "daily_5tc": "2026-12-18",
+  "ffa_curve": "2026-12-21",
   "published_5tc": "2026-11",
   "sec_marks": "2026-09-30",
   "td3c_weekly": "2026-12-18"
  },
- "built_on": "2026-12-22",
- "documents": 1740,
+ "built_on": "2026-12-29",
+ "documents": 1741,
  "downloads": [
   {
    "description": "Settlement less the FFA price 1, 2 and 3 months before, by contract month, USD a day",
@@ -82,7 +82,7 @@
   {
    "documents": 604,
    "first_retrieved": "2026-11-17T16:25:21Z",
-   "last_retrieved": "2026-12-22T14:21:12Z",
+   "last_retrieved": "2026-12-29T15:15:02Z",
    "licence": [
     "Copyright of the publisher (Reuters text as republished); cached, not redistributed",
     "Copyright of the publisher; cached, not redistributed"
@@ -125,7 +125,7 @@
   {
    "documents": 108,
    "first_retrieved": "2026-11-24T17:55:00Z",
-   "last_retrieved": "2026-12-22T14:18:06Z",
+   "last_retrieved": "2026-12-29T15:11:59Z",
    "licence": [
     "US public record (SEC EDGAR)"
    ],
@@ -159,7 +159,7 @@
   {
    "documents": 64,
    "first_retrieved": "2026-11-17T19:42:47Z",
-   "last_retrieved": "2026-12-22T14:18:15Z",
+   "last_retrieved": "2026-12-29T15:12:09Z",
    "licence": [
     "Copyright of the publisher; its robots.txt allows reference use; cached, not redistributed",
     "Copyright of the publisher; robots content signal use=reference, ai-train=no; cached, not redistributed"
@@ -188,9 +188,9 @@
    "source": "The Edge Malaysia (Baltic weekly report)"
   },
   {
-   "documents": 293,
+   "documents": 294,
    "first_retrieved": "2026-11-17T20:18:38Z",
-   "last_retrieved": "2026-12-16T02:32:54Z",
+   "last_retrieved": "2026-12-29T15:15:32Z",
    "licence": [
     "Copyright of the publisher; cached, not redistributed"
    ],
